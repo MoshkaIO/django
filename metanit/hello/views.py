@@ -5,8 +5,8 @@ def index(request):
     return HttpResponse("<h2>Главная</h2>")
 
 
-def user(request, name="Undefined"):
-    return HttpResponse(f"<h2>Имя: {name}</h2>")
+def user(request, name="Undefined", age =0):
+    return HttpResponse(f"<h2>Имя: {name}  Возраст: {age}</h2>")
 
 def about(request, name, age):
     return HttpResponse(f"""
