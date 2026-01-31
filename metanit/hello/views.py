@@ -2,7 +2,11 @@ from django.http import HttpResponse
 
 
 def index(request):
-    return HttpResponse("Hello METANIT.COM", headers={"SecretCode": "21234567"})
+    return HttpResponse("<h2>Главная</h2>")
+
+
+def user(request, name="Undefined"):
+    return HttpResponse(f"<h2>Имя: {name}</h2>")
 
 def about(request, name, age):
     return HttpResponse(f"""
