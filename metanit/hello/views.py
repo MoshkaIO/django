@@ -2,18 +2,16 @@ from django.http import HttpResponse
 
 
 def index(request):
-    return HttpResponse("<h2>Главная</h2>")
+    return HttpResponse("Главная страница")
 
 
-def user(request, name="Undefined", age =0):
-    return HttpResponse(f"<h2>Имя: {name}  Возраст: {age}</h2>")
+def products(request, id):
+    return HttpResponse(f"Товар {id}")
 
-def about(request, name, age):
-    return HttpResponse(f"""
-            <h2>О пользователе</h2>
-            <p>Имя: {name}</p>
-            <p>Возраст: {age}</p>
-    """, )
 
-def contact(request):
-    return HttpResponse("Контакты")
+def comments(request, id):
+    return HttpResponse(f"Комментарии о товаре {id}")
+
+
+def questions(request, id):
+    return HttpResponse(f"Вопросы о товаре {id}")

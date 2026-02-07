@@ -1,0 +1,5 @@
+.venv/
+.idea/
+metanit/.idea/
+metanit/metanit/__pycache__/
+metanit/hello/__pycache__/
