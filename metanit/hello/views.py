@@ -1,22 +1,12 @@
-from django.http import JsonResponse
-from django.core.serializers.json import DjangoJSONEncoder
+from django.http import HttpResponse
 
 
-def index(request):
-    bob = Person("Bob", 41)
-    return JsonResponse(bob, safe=False, encoder=PersonEncoder)
-
-
-class Person:
-
-    def __init__(self, name, age):
-        self.name = name  # имя человека
-        self.age = age  # возраст человека
-
-
-class PersonEncoder(DjangoJSONEncoder):
-    def default(self, obj):
-        if isinstance(obj, Person):
-            return {"name": obj.name, "age": obj.age}
-            # return obj.__dict__
-        return super().default(obj)
+# установка куки
+def set(request):
+    # получаем из строки запроса имя пользователя
+    username = request.GET.get("username", "Undefined")
+    # создаем объект ответа
+    response = HttpResponse(f"Hello {username}")
+    # передаем его в куки
+    response.set_cookie("username", username)
+    return response
