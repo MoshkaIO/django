@@ -2,10 +2,16 @@ from django.http import HttpResponse
 
 
 def index(request):
-    return HttpResponse("<h2>Главная</h2>")
+    return HttpResponse("Главная страница")
 
 
-def user(request):
-    age = request.GET.get("age", 0)
-    name = request.GET.get("name", "Undefined")
-    return HttpResponse(f"<h2>Имя: {name}  Возраст: {age}</h2>")
+def products(request):
+    return HttpResponse("Список товаров")
+
+
+def new(request):
+    return HttpResponse("Новые товары")
+
+
+def top(request):
+    return HttpResponse("Наиболее популярные товары")
