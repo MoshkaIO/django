@@ -1,17 +1,17 @@
-from django.http import HttpResponse
+from django.http import HttpResponse, HttpResponseRedirect, HttpResponsePermanentRedirect
 
 
 def index(request):
-    return HttpResponse("Главная страница")
+    return HttpResponse("Index")
 
 
-def products(request, id):
-    return HttpResponse(f"Товар {id}")
+def about(request):
+    return HttpResponse("About")
 
 
-def comments(request, id):
-    return HttpResponse(f"Комментарии о товаре {id}")
+def contact(request):
+    return HttpResponseRedirect("/about")
 
 
-def questions(request, id):
-    return HttpResponse(f"Вопросы о товаре {id}")
+def details(request):
+    return HttpResponsePermanentRedirect("/")
