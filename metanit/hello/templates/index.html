@@ -5,10 +5,11 @@
     <title>Django on METANIT.COM</title>
 </head>
 <body>
-    <ul>
-        {% for lan in langs %}
-        <li>{{ lan }}</li>
-        {% endfor %}
-    </ul>
+    {% with name="Tom" age=29 %}
+    <div>
+        <p>Name: {{ name }}</p>
+        <p>Age: {{ age }}</p>
+    </div>
+{% endwith %}
 </body>
 </html>
