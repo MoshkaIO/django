@@ -5,10 +5,11 @@
     <title>Django на METANIT.COM</title>
 </head>
 <body>
-    {{ body }}
 
-    {% autoescape off %}
-        {{ body }}
-    {% endautoescape %}
+    {% comment %}
+        <p>Вывод содержимого в шаблон Django</p>
+    {% endcomment %}
+
+    {{ body }}
 </body>
 </html>
