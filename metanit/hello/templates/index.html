@@ -6,9 +6,12 @@
 </head>
 <body>
     <div>
-{% with message="Hello" %}
-    <h2>{{ message|add:" Django" }}</h2>
-{% endwith %}
+        {% with value=34232.34 %}
+        {{ value|floatformat }}
+        {{ value|floatformat:3 }}
+        {{ value|floatformat:"0" }}
+        {{ value|floatformat:"2g" }}
+        {% endwith %}
     </div>
 </body>
 </html>
