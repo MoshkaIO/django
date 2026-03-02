@@ -1,6 +1,6 @@
+from datetime import datetime
 from django.shortcuts import render
 
 
 def index(request):
-    langs = ["Python", "JavaScript", "Java", "C#", "C++"]
-    return render(request, "index.html", context={"langs": langs})
+    return render(request, "index.html", context={"my_date": datetime.now()})

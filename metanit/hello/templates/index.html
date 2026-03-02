@@ -6,12 +6,9 @@
 </head>
 <body>
     <div>
-        {% with value=34232.34 %}
-        {{ value|floatformat }}
-        {{ value|floatformat:3 }}
-        {{ value|floatformat:"0" }}
-        {{ value|floatformat:"2g" }}
-        {% endwith %}
-    </div>
+<h2>{{ my_date|date:"d.m.Y" }}</h2>
+<h2>{{ my_date|date:"H:i" }}</h2>
+<h2>{{ my_date|date:"c" }}</h2>
+<h2>{{ my_date|date:"SHORT_DATE_FORMAT" }}</h2>
 </body>
 </html>
