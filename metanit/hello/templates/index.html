@@ -2,16 +2,13 @@
 <html>
 <head>
     <meta charset="utf-8" />
-    <title>Django на METANIT.COM</title>
+    <title>Django on METANIT.COM</title>
 </head>
 <body>
-
-    {% if n > 0 %}
-    <p>Число положительное</p>
-{% elif n < 0 %}
-    <p>Число отрицательное</p>
-{% else %}
-    <p>Число равно нулю</p>
-{% endif %}
+    <ul>
+        {% for lan in langs %}
+        <li>{{ lan }}</li>
+        {% endfor %}
+    </ul>
 </body>
 </html>
