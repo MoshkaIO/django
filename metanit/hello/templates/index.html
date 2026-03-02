@@ -5,11 +5,9 @@
     <title>Django on METANIT.COM</title>
 </head>
 <body>
-    {% with name="Tom" age=29 %}
-    <div>
-        <p>Name: {{ name }}</p>
-        <p>Age: {{ age }}</p>
-    </div>
-{% endwith %}
+    <p>{% now "Y" %}</p>
+    <p>{% now "F j Y" %}</p>
+    <p>{% now "N, j, Y" %}</p>
+    <p>{% now "N j, Y, P" %}</p>
 </body>
 </html>
