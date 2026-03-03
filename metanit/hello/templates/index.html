@@ -1,14 +1,13 @@
 <!DOCTYPE html>
+{% load static %}
 <html>
 <head>
     <meta charset="utf-8" />
-    <title>Django on METANIT.COM</title>
+    <link rel="stylesheet" href="{% static "css/styles.css" %}" />
+    <title>Django на METANIT.COM</title>
 </head>
 <body>
-    <div>
-<h2>{{ my_date|date:"d.m.Y" }}</h2>
-<h2>{{ my_date|date:"H:i" }}</h2>
-<h2>{{ my_date|date:"c" }}</h2>
-<h2>{{ my_date|date:"SHORT_DATE_FORMAT" }}</h2>
+    <h1>Troll</h1>
+    <img src="{% static "images/trollface.jpg" %}" alt="зимний лес" >
 </body>
 </html>
