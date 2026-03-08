@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Список pv</title>
+</head>
+<body>
+
+<h2>Список pv</h2>
+```
+{% for pv_info in pv_info_list %}
+<h3> {{pv_info.header}}</h3>
+<h3> Описание </h3>
+<div> {{pv_info.description}}</div>
+<p>---</p>
+<p>---</p>
+{% endfor %}
+
+</body>
+</html>
