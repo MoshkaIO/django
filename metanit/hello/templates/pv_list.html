@@ -1,20 +1,15 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Список pv</title>
-</head>
-<body>
+{% extends "base.html" %}
+{% load static %}
+{% block title %}{{title}}{% endblock title %}
+{% block header %}{{header}}{% endblock header %}
 
-<h2>Список pv</h2>
-```
-{% for pv_info in pv_info_list %}
-<h3> {{pv_info.header}}</h3>
-<h3> Описание </h3>
-<div> {{pv_info.description}}</div>
-<p>---</p>
-<p>---</p>
-{% endfor %}
+{% block content%}
 
-</body>
-</html>
+    {% for pv_info in pv_info_list %}
+    {% include "pv_block.html" with pv_info=pv_info %}
+    {% endfor %}
+<img src="{% static "images//trollface.jpg" %}" alt="Здесь должна быть ссылка на изображение" >0
+{% endblock content %}
+
+
+
