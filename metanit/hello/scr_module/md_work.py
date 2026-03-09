@@ -19,6 +19,7 @@ def t_1():
     return
 
 def get_info_md_filename(filename: str):
+    """Получает всю информацию из файла md с таким именем"""
     base_dir = settings.BASE_DIR
     path = f"{base_dir}/hello/static/md/{filename}.md"
     content = get_file(path)
@@ -33,6 +34,11 @@ def get_file(path: str)-> str:
 
 
 def get_pv_info_list(full_content: str) -> list:
+    """
+    Собирает всю информацию о всех pv в тексте
+    :param full_content (str): Текст с информацией о нескольких pv
+    :return (list[dict{str}]: Собранная информация о pv
+    """
     start_content_pos = full_content.find("#####")
     pv_content = full_content[start_content_pos:]
 
@@ -46,8 +52,8 @@ def get_pv_info_list(full_content: str) -> list:
     return result
 
 
-def md_pv_split(content_str: str):
-    """ Разделяет md файл с информацией о pv"""
+def md_pv_split(content_str: str) -> list:
+    """ Разделяет md текст с информацией о pv на участки"""
     pv_part_list = content_str.split("#####")
     clear_empty_in_list(pv_part_list)
     repaired_pv_part_list = []
@@ -64,18 +70,21 @@ def clear_empty_in_list(str_list: list):
             str_list.remove(str)
 
 
-def analyse_pv_content(pv_part: str):
+def analyse_pv_content(pv_part: str) -> dict:
     """
-    Анализирует информацию о pv
+    Собирает информацию о конкретном pv
     :param pv_part (str): Подстрока .md файла с информацией о конкретном pv
-    :return:
+    :return (dict{str}): Собранная о pv информация
     """
     pv_part_line_list = pv_part.split("\n")
     result = {}
     pv_header = find_pv_header(pv_part_line_list)
     pv_descr = get_description(pv_part)
+    pv_rating = get_rating(pv_part)
+
     result["header"] = pv_header
     result["description"] = pv_descr
+    result["rating"] = pv_rating
     return result
 
 def find_pv_header(pv_part_line_list: list[str]):
@@ -104,6 +113,22 @@ def get_description(pv_md_info: str):
     descr_raw_str = descr_raw_str.replace("Описание:", "")
     return descr_raw_str
 
+def get_rating(pv_info_md: str) -> str:
+    """
+    Извлекает информацию о рейтинге pv
+    :param pv_info_md (str): Текст с информацией о pv в формате md
+    :return (str): Рейтинг pv
+    """
+    rating_pos = get_rating_pos(pv_info_md)
+    photo_pos = get_photo_pos(pv_info_md)
+    rating_raw_str = pv_info_md[rating_pos: photo_pos]
+    rating_raw_str = rating_raw_str.replace("Оценка:", "")
+    last_enter_pos = rating_raw_str.rfind("\n")
+    rating_raw_str = rating_raw_str[:last_enter_pos]
+    print(rating_raw_str)
+    rating_str = rating_raw_str
+    return rating_str
+
 def get_description_pos(pv_md_info: str):
     """ Возвращает позицию начала описания в тексте"""
     return pv_md_info.find("Описание:")
@@ -111,6 +136,10 @@ def get_description_pos(pv_md_info: str):
 def get_rating_pos(pv_info_md: str):
     """ Возвращает позицию рейтинга в тексте"""
     return pv_info_md.find("Оценка:")
+
+def get_photo_pos(pv_info_md: str) -> int:
+    """ Возвращает позицию фотографии в тексте"""
+    return pv_info_md.find("Фото:")
 
 if __name__ == "__main__":
     t_1()
