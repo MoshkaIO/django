@@ -3,3 +3,4 @@
 metanit/.idea/
 metanit/metanit/__pycache__/
 metanit/hello/__pycache__/
+metanit/hello/static/webdav_obs/
