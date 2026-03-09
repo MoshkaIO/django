@@ -81,10 +81,13 @@ def analyse_pv_content(pv_part: str) -> dict:
     pv_header = find_pv_header(pv_part_line_list)
     pv_descr = get_description(pv_part)
     pv_rating = get_rating(pv_part)
+    pv_image = get_image(pv_part)
+
 
     result["header"] = pv_header
     result["description"] = pv_descr
     result["rating"] = pv_rating
+    result["image"] = pv_image
     return result
 
 def find_pv_header(pv_part_line_list: list[str]):
@@ -128,6 +131,21 @@ def get_rating(pv_info_md: str) -> str:
     print(rating_raw_str)
     rating_str = rating_raw_str
     return rating_str
+
+def get_image(pv_info_md: str) -> str:
+    photo_pos = get_photo_pos(pv_info_md)
+    photo_raw_str = pv_info_md[photo_pos:]
+    image_name = get_content_of_link(photo_raw_str)
+    image_name =f"images/{image_name}"
+    print(image_name)
+    return image_name
+
+def get_content_of_link(str_md):
+    link_pos = str_md.find("[[")
+    link_end_pos=str_md.find("]]")
+    link_content = str_md[link_pos:link_end_pos]
+    link_content = link_content.replace("[[", "")
+    return link_content
 
 def get_description_pos(pv_md_info: str):
     """ Возвращает позицию начала описания в тексте"""

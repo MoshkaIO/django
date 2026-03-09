@@ -4,6 +4,7 @@ from hello import views
 urlpatterns = [
     path("", views.index),
     path("test_pv", views.pv_page),
-    path("test pv templates", views.pv_page_test)
+    path("test pv templates", views.pv_page_template_test),
+    path("test pv info", views.pv_info_extract_test)
     # path("contact/", views.contacts),
 ]
