@@ -1,4 +1,7 @@
-from django.conf import settings
+try:
+    from django.conf import settings
+except Exception:
+    pass
 
 
 def t_1():
@@ -14,7 +17,7 @@ def t_1():
         pv_info_md_list = md_pv_split(pv_content)
         for pv_info_md in pv_info_md_list:
             analyse_pv_result = analyse_pv_content(pv_info_md)
-            print(analyse_pv_result)
+            # print(analyse_pv_result)
 
     return
 
@@ -32,6 +35,18 @@ def get_file(path: str)-> str:
         full_file_content = file.read()
         return full_file_content
 
+def add_manufacturer(dict_list: list[dict], manufacturer: str):
+    """
+    Добавляет поле "производитель" в словари списке
+
+    :param dict_list: (list[dict]) Список словарей. Любых.
+    :param manufacturer: (str) Название производителя
+    """
+    for some_dict in dict_list:
+        some_dict["manufacturer"] = manufacturer
+    return
+
+
 
 def get_pv_info_list(full_content: str) -> list:
     """
@@ -42,7 +57,7 @@ def get_pv_info_list(full_content: str) -> list:
     start_content_pos = full_content.find("#####")
     pv_content = full_content[start_content_pos:]
 
-    file_strings = pv_content.split("\n")
+    # file_strings = pv_content.split("\n")
     # print(full_file_content)
     result = []
     pv_info_md_list = md_pv_split(pv_content)
@@ -111,8 +126,9 @@ def get_description(pv_md_info: str):
     descr_raw_str = pv_md_info[descr_position:rating_position]
     last_enter_pos = descr_raw_str.rfind("\n")
     descr_raw_str = descr_raw_str[:last_enter_pos]
-    descr_raw_str = descr_raw_str.replace("\n", "")
-    descr_raw_str = descr_raw_str.replace("\t", "")
+    descr_raw_str = descr_raw_str.replace("\n", " ")
+    descr_raw_str = descr_raw_str.replace("\t", " ")
+    descr_raw_str = descr_raw_str.replace("  ", " ")
     descr_raw_str = descr_raw_str.replace("Описание:", "")
     return descr_raw_str
 
@@ -128,7 +144,7 @@ def get_rating(pv_info_md: str) -> str:
     rating_raw_str = rating_raw_str.replace("Оценка:", "")
     last_enter_pos = rating_raw_str.rfind("\n")
     rating_raw_str = rating_raw_str[:last_enter_pos]
-    print(rating_raw_str)
+    # print(rating_raw_str)
     rating_str = rating_raw_str
     return rating_str
 
@@ -137,7 +153,7 @@ def get_image(pv_info_md: str) -> str:
     photo_raw_str = pv_info_md[photo_pos:]
     image_name = get_content_of_link(photo_raw_str)
     image_name =f"webdav_obs/Pendosaytina`s Obsidian/img/{image_name}"
-    print(image_name)
+    # print(image_name)
     return image_name
 
 def get_content_of_link(str_md):

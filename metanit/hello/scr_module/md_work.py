@@ -14,7 +14,7 @@ def t_1():
         pv_info_md_list = md_pv_split(pv_content)
         for pv_info_md in pv_info_md_list:
             analyse_pv_result = analyse_pv_content(pv_info_md)
-            print(analyse_pv_result)
+            # print(analyse_pv_result)
 
     return
 
@@ -128,7 +128,7 @@ def get_rating(pv_info_md: str) -> str:
     rating_raw_str = rating_raw_str.replace("Оценка:", "")
     last_enter_pos = rating_raw_str.rfind("\n")
     rating_raw_str = rating_raw_str[:last_enter_pos]
-    print(rating_raw_str)
+    # print(rating_raw_str)
     rating_str = rating_raw_str
     return rating_str
 
@@ -137,7 +137,7 @@ def get_image(pv_info_md: str) -> str:
     photo_raw_str = pv_info_md[photo_pos:]
     image_name = get_content_of_link(photo_raw_str)
     image_name =f"images/{image_name}"
-    print(image_name)
+    # print(image_name)
     return image_name
 
 def get_content_of_link(str_md):
