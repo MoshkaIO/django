@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}{{title}}{% endblock title %}
+{% block header %}{{header}}{% endblock header %}
+
+{% block content%}
+
+
+{% include "pv_list_block.html" with pv_info_list=pv_info_list %}
+<p><a href="/pv_info/"> Вернуться к списку производителей </a> </p>
+
+<img src="{% static "images/trollface.jpg" %}" alt="Здесь должна быть ссылка на изображение" width=400, height =400>
+
+{% endblock content %}
+
+
+

@@ -56,7 +56,7 @@ def get_full_info(content_dict_list: list[dict])-> list[dict]:
         manufacturer = os.path.basename(path).replace(".md", "")
         mw2.add_manufacturer(info, manufacturer)
         # info["manufacturer"] =
-        result.append({"path": path, "info": info})
+        result.append({"path": path, "manufacturer": manufacturer ,"info": info})
     return result
 
 
@@ -69,12 +69,20 @@ def run_md_process(base_dir):
     # base_dir = "C:/Users/Mihail/PycharmProjects/django/metanit"
     # path = f"{base_dir}/hello/static/webdav_obs/Pendosaytina`s Obsidian/Увеселительные напитки/"
     path = os.path.join(base_dir,"hello","static","webdav_obs", "Pendosaytina`s Obsidian", "Увеселительные напитки")
-    result_path = os.path.join(base_dir,"hello","static","json", "pv_info.json")
+    result_list_path = os.path.join(base_dir, "hello", "static", "json", "pv_info_list.json")
+    result_dict_path = os.path.join(base_dir, "hello", "static", "json", "pv_info_dict.json")
     md_filepath_list = find_all_md_in_dir(path, "md")
     content_dict_list = get_full_content(md_filepath_list)
     info_dict_list = get_full_info(content_dict_list)
-    js.write_json(result_path, info_dict_list)
+    pv_info_dict = {}
+    for info_dict in info_dict_list:
+        manufacturer = info_dict["manufacturer"]
+        pv_info_dict[manufacturer] = info_dict
+        pass
+    js.write_json(result_list_path, info_dict_list)
+    js.write_json(result_dict_path, pv_info_dict)
     return
+
 
 
 if __name__ == "__main__":

@@ -1,7 +1,11 @@
+import os.path
+
 try:
     from django.conf import settings
 except Exception:
     pass
+
+from ..common_package import json_work as jw
 
 
 def t_1():
@@ -25,9 +29,33 @@ def get_info_md_filename(filename: str):
     """Получает всю информацию из файла md с таким именем"""
     base_dir = settings.BASE_DIR
     path = f"{base_dir}/hello/static/webdav_obs/Pendosaytina`s Obsidian/Увеселительные напитки/{filename}.md"
-    content = get_file(path)
-    result = get_pv_info_list(content)
+    json_content = get_full_json_dict()
+    # content = get_file(path)
+    # result = get_pv_info_list(content)
+    result = json_content[filename]["info"]
     return result
+
+def get_link_struct():
+    result_list = []
+    json_content = get_full_json_dict()
+    for manufacturer in json_content.keys():
+        manufacturer_dict = json_content[manufacturer]
+        pv_list = manufacturer_dict["info"]
+        pv_name_list = []
+        for pv in pv_list:
+            pv_name_list.append(pv["header"])
+        result_list.append({"manufacturer": manufacturer, "pv_name_list":pv_name_list})
+
+    return result_list
+
+
+def get_full_json_dict() -> dict:
+    """ Просто грузит из готового файлика всю инфу обо всех pv и производителях"""
+    base_dir = settings.BASE_DIR
+    json_file_path = os.path.join(base_dir, "hello", "static", "json", "pv_info_dict.json")
+    json_content = jw.read_json(json_file_path)
+    return json_content
+
 
 def get_file(path: str)-> str:
     """ Возвращает полное содержимое файла в виде строки"""
@@ -51,6 +79,7 @@ def add_manufacturer(dict_list: list[dict], manufacturer: str):
 def get_pv_info_list(full_content: str) -> list:
     """
     Собирает всю информацию о всех pv в тексте
+
     :param full_content (str): Текст с информацией о нескольких pv
     :return (list[dict{str}]: Собранная информация о pv
     """

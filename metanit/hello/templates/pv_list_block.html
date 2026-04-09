@@ -1,0 +1,6 @@
+{% for pv_info in pv_info_list %}
+    {% include "pv_block.html" with pv_info=pv_info %}
+<p> Подробнее о pv можно узнать <a href="/pv_info/{{ pv_info.manufacturer }}/{{ pv_info.header }}"> по ссылке </a> </p>
+{% empty %}
+<p> ээээххх</p>
+{% endfor %}
