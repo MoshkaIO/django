@@ -1,9 +1,11 @@
 <!DOCTYPE html>
 <!--Специальный тег загрузки статических файлов-->
+{% load static %}
 <html>
 <head>
     <meta charset="utf-8" />
     <title>{% block title %}Default title{% endblock title %}</title>
+    <link rel="stylesheet" href="{% static "css/styles.css" %}" />
 </head>
 <body>
     {% include "header.html"  %}

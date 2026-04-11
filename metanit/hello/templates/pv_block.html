@@ -1,12 +1,13 @@
-<h3> {{pv_info.header}}</h3>
-{% load static %}
-<p>  Производитель: {{pv_info.manufacturer}}</p>
-<h3> Описание </h3>
-<div> {{pv_info.description}}</div>
-<h3> Оценка</h3>
-<div> {{pv_info.rating}}</div>
-<h3> Внешний вид</h3>
-<div> <img src="{% static pv_info.image %}" alt="Здесь должна быть ссылка на изображение pv"
-           width=400, height =400></div>
-<p>---</p>
-<p>---</p>
+<div class="pv_block">
+
+    <h3> {{pv_info.header}}</h3>
+    {% load static %}
+    <p> Производитель: {{pv_info.manufacturer}}</p>
+    <h3> Описание </h3>
+    <div> {{pv_info.description}}</div>
+    <h3> Оценка</h3>
+    <div> {{pv_info.rating}}</div>
+    <h3> Внешний вид</h3>
+    <div><img class="pv_image" src="{% static pv_info.image %}" alt="Здесь должна быть ссылка на изображение pv"
+              width=400, height=400></div>
+</div>

@@ -1,5 +1,5 @@
 {% for pv_name in pv_name_list %}
-<p>_____<a href="/pv_info/{{ manufacturer }}/{{ pv_name }}"> {{pv_name}} </a> </p>
+<li class="pv_li"> <a class="pv_link" href="/pv_info/{{ manufacturer }}/{{ pv_name }}"> {{pv_name}} </a> </li>
 {% empty %}
 <p> о нет, тут пустой список</p>
 {% endfor %}

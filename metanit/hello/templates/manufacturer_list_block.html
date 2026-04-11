@@ -1,4 +1,12 @@
-{% for manufacturer_info in manufacturer_info_list %}
-<p> <a href="/pv_info/{{ manufacturer_info.manufacturer }}/"> {{manufacturer_info.manufacturer}} </a> </p>
-    {% include "pv_link_list_block.html" with pv_name_list=manufacturer_info.pv_name_list manufacturer=manufacturer_info.manufacturer %}
-{% endfor %}
+<div class ="general_link_block">
+    <ul>
+    {% for manufacturer_info in manufacturer_info_list %}
+    <li class="manufacturer_li"><a class="manufacturer_link" href="/pv_info/{{ manufacturer_info.manufacturer }}/"> {{manufacturer_info.manufacturer}} </a>
+        <ul>
+            {% include "pv_link_list_block.html" with pv_name_list=manufacturer_info.pv_name_list manufacturer=manufacturer_info.manufacturer %}
+        </ul>
+    </li>
+    {% endfor %}
+
+</ul>
+</div>

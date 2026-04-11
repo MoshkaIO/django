@@ -5,13 +5,19 @@
 
 {% block content%}
 
+<div class="pv_page_default_wrap_vert">
+    <div class="pv_page_default_wrap_horiz">
+        {% include "pv_list_block.html" with pv_info_list=pv_info_list %}
+        {% include "manufacturer_list_block.html" with manufacturer_info_list=manufacturer_info_list %}
+    </div>
 
-{% include "pv_list_block.html" with pv_info_list=pv_info_list %}
-<p><a href="/pv_info/"> Вернуться к списку производителей </a> </p>
+    <p><a href="/pv_info/"> Вернуться к списку производителей </a></p>
 
-<img src="{% static "images/trollface.jpg" %}" alt="Здесь должна быть ссылка на изображение" width=400, height =400>
-
+    <img src="{% static "images/trollface.jpg" %}" alt="Здесь должна быть ссылка на изображение" width=400, height=400>
+</div>
 {% endblock content %}
+
+
 
 
 
