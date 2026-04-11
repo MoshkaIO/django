@@ -1,0 +1,1062 @@
+[
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\Abbe.md",
+        "manufacturer": "Abbe",
+        "info": [
+            {
+                "header": "Тёмный эль",
+                "description": " Если игнорировать общее непонимание эля как такового, вполне неплохо. Это [[Kozel#Темный козел]] из мира эля, в хорошем смысле.",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 6/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250612002558.png",
+                "manufacturer": "Abbe"
+            },
+            {
+                "header": "Abbe Ruby",
+                "description": " ТОЛЬКО РОЗЛИВ Легкокислый, эльный привкус (горечь), мелкие пузырьки, легкая газация",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 6/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20251104204655.png",
+                "manufacturer": "Abbe"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\Bad Brew (B.A.D).md",
+        "manufacturer": "Bad Brew (B.A.D)",
+        "info": [
+            {
+                "header": "Бэд Сэйбел Виз Рэд Каррент",
+                "description": " Кислое. +- километр норм. Среднегазированное. Соответствует описанию (https://rusbeershop.ru/catalog/beer-76422/)",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 8/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250908223349.png",
+                "manufacturer": "Bad Brew (B.A.D)"
+            },
+            {
+                "header": "Гранат Розмарин Перец",
+                "description": "  Что-то на частотах глинтвейна. Среднегазированный Густоватый (\"Саур-Смузи\") Гранатовый непрозрачный цвет Кисленький гранат, есть аромат и вкус розмарина. Остринка от перца накапливается, где-то после первой трети уже жжёт Обжигает горло немного  Для острых ощущений вполне подойдет.",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 8/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20251104193650.png",
+                "manufacturer": "Bad Brew (B.A.D)"
+            },
+            {
+                "header": "Honey Cake",
+                "description": " Реально медовый пирог + стаут. Очень сладкий. Мать моя женщина",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 8/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20260118162501.png",
+                "manufacturer": "Bad Brew (B.A.D)"
+            },
+            {
+                "header": "Смузи груша",
+                "description": " Грушевый пирог. Норм. Кому как.",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 8.5/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20260118164934.png",
+                "manufacturer": "Bad Brew (B.A.D)"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\Chesters.md",
+        "manufacturer": "Chesters",
+        "info": [
+            {
+                "header": "Честерс лесные ягоды",
+                "description": " Ягодки, идеально по кислости и сладости. Одобрен большинством, но поднадоел из-за частого употребления Можно брать в любом количестве и не пожалеть",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 10/10\n\tДмитрий: 9/10\n\tМатвей: 8/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/честерс лесные ягоды.png",
+                "manufacturer": "Chesters"
+            },
+            {
+                "header": "Честерс вишня",
+                "description": " Вишнё харош норм чиназе Можно спокойно брать 2 или в дополнение к [[Chesters#Честерс лесные ягоды|Лесные ягоды]] ",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 9/10\n\tДмитрий: 9/10\n\tМатвей: 7/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/честерс вишня.png",
+                "manufacturer": "Chesters"
+            },
+            {
+                "header": "Честерс груша",
+                "description": " Сладкая груша, неодобрен большинством, на любителя. В любом случае не брать больше 1",
+                "rating": "\n\tМихаил: 7/10\n\tДмитрий: 8/10\n\tМатвей:  3/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/честерс груша.png",
+                "manufacturer": "Chesters"
+            },
+            {
+                "header": "Честерс обычное яблоко",
+                "description": " Яблочко сладенькое, исследован меньше остальных Люди относятся к нему скептически  В целом можно взять 1 в случае яблочных кондиций",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 5/10\n\tДмитрий: 6.5/10\n\tМатвей: 2/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/честерс яблоко.png",
+                "manufacturer": "Chesters"
+            },
+            {
+                "header": "Честерс яблоко сухое",
+                "description": " Алло, всмысле сухое Почти не сладкий, в магазинах его не разбирают Имеет горчинку Я вас удивлю если скажу что чувствуется яблоко? Нет? Ну ладно Брать чисто для сравнения с [[Chesters#Честерс обычное яблоко|обычным яблоком]]",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 4/10\n\tДмитрий: -\n\tМатвей: 1/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/честерс сухое яблоко.png",
+                "manufacturer": "Chesters"
+            },
+            {
+                "header": "Честерс крыжовник малина",
+                "description": " Хороший баланс крыжовника и малины Завоз 2025-го года Уверенный, из семейства чиназесов, можно и 2 взять Многим понравился",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 8/10\n\tДмитрий: 7/10\n\tМатвей: 8/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/честерс малина крыжовник.png",
+                "manufacturer": "Chesters"
+            },
+            {
+                "header": "Честерс клубника кокос",
+                "description": " Клубника норм Кокос средне Вообще средне Лучше не брать больше одного",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 5/10\n\tДмитрий: 0/10 (не любит кокос)\n\tМатвей: 5/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/честерс клубника кокос.png",
+                "manufacturer": "Chesters"
+            },
+            {
+                "header": "Честерс персик абрикос",
+                "description": " Персик сладенький Абрикосик уверенный Неплох",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 7/10\n\tДмитрий: 10/10\n\tМатвей: 6/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/честерс персик абрикос.png",
+                "manufacturer": "Chesters"
+            },
+            {
+                "header": "Честерс ежевика",
+                "description": " Немного ежевики Но есть привкус **мыла** Не рекомендуется",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 3/10\n\tДмитрий: 2/10\n\tМатвей: 1/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/честерс ежевика мята.png",
+                "manufacturer": "Chesters"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\DaDa.md",
+        "manufacturer": "DaDa",
+        "info": [
+            {
+                "header": "Сидр №1. Яблочный сухой",
+                "description": " Вроде как просто кислый чувак как [[Маркет (перекресток)#Яблочный полусладкий]]с горчинкой и фруктовым пюре. Стоит 250",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 8/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250814204017.png",
+                "manufacturer": "DaDa"
+            },
+            {
+                "header": "Сидр №3. Яблочный полусладкий.",
+                "description": " Меняет представление о сидре. На его фоне остальные сидры - газировка. Как я понял, смысл в нефильтрованности. Отдает яблочным пюре (есть немного мякоти), вкус грамотно сладкий. Но и стоит соответствующее. Не рекомендуется брать больше 1, попробуйте что-нибудь ещё из той же оперы. В целом был оценен положительно. СТОИТ ЧТО-ТО ВРОДЕ 250!!!!!!!!!!!",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 9/10\n\t",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250525231324.png",
+                "manufacturer": "DaDa"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\Double Tree.md",
+        "manufacturer": "Double Tree",
+        "info": [
+            {
+                "header": "Зеленое яблоко",
+                "description": " Лёгкий чиназес, почти без сахара, с легкой яблочной кислинкой.  Можно брать 1 уверенно, 2 по желанию.",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 8/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250510232635.png",
+                "manufacturer": "Double Tree"
+            },
+            {
+                "header": "Красное яблоко",
+                "description": " Чуть меньший чиназес, действительно присутствует вайб красного яблока (которое рыхлое и грамотно кисло-сладкое). Однако также есть какой-то референс к шампанскому (по газированности и количеству сахара, но без горечи). ",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 6.5/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250525225644.png",
+                "manufacturer": "Double Tree"
+            },
+            {
+                "header": "Дикие ягоды",
+                "description": " По сути является менее сладкой версией [[Chesters#Честерс лесные ягоды]]. Аналогично яблоку, более водянистый, следовательно, проще утолить жажду.",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 9/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250510232827.png",
+                "manufacturer": "Double Tree"
+            },
+            {
+                "header": "Малина",
+                "description": " Кисло сладкий \"чинащ\" (чиназес - торопился пока делал заметку). ",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 7/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:\n\tДаня Ф: 7/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250729101401.png",
+                "manufacturer": "Double Tree"
+            },
+            {
+                "header": "Киви",
+                "description": " Сладкий киви, удовлетворительно",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 5.5/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250729101904.png",
+                "manufacturer": "Double Tree"
+            },
+            {
+                "header": "Золотое яблоко",
+                "description": " В целом как [[Double Tree#Зеленое яблоко]], но мягче. Легкая яблочная горчинка. Среднегаз. Почти не сладкий.",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 7/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20251104193109.png",
+                "manufacturer": "Double Tree"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\DR.DIESEL.md",
+        "manufacturer": "DR.DIESEL",
+        "info": [
+            {
+                "header": "Малина лайм",
+                "description": " Лайм не бесит Малина ощущается поменьше Не скатывается до уровня откровенного лимонада, какую-то планку держит",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 6/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250507170825.png",
+                "manufacturer": "DR.DIESEL"
+            },
+            {
+                "header": "Вишня Персик",
+                "description": " Такой неплохой братанчик. Вишня сладкая, хорошо сочетается с... ну да, персиком.",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 6/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250525230709.png",
+                "manufacturer": "DR.DIESEL"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\ESSA.md",
+        "manufacturer": "ESSA",
+        "info": [
+            {
+                "header": "Яблоко-груша 0",
+                "description": " По сути является безалкогольной и подслащенной версией [[Double Tree#Зеленое яблоко]] Достаточно достойный напиток с точки зрения безалкогольности, но это безалкогольный сидр... То есть... Лимонад? Газировка?",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 6/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250510234725.png",
+                "manufacturer": "ESSA"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\Fern.md",
+        "manufacturer": "Fern",
+        "info": [
+            {
+                "header": "Ферн Вишнёвый",
+                "description": " Неплохой. Очень сладкий, отдает нотками дереве и немного корицы. Вишня скорее кондитерская (за счет сладости). Рекомендуется брать 1.",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 6/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/ферн вишня.png",
+                "manufacturer": "Fern"
+            },
+            {
+                "header": "Ферн малина",
+                "description": " Нормальный, сладенькая малина. Можно спокойно брать 1. Второй лучше возьмите из соседних чиназесов.",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 6/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/ферн малина.png",
+                "manufacturer": "Fern"
+            },
+            {
+                "header": "Ферн арбуз",
+                "description": " Слабенький арбуз. Если хочется арбузного, попробуйте что-нибудь другое",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 5/10\n\tДмитрий: 3/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/ферн арбуз.png",
+                "manufacturer": "Fern"
+            },
+            {
+                "header": "Ферн Гранат",
+                "description": " Нормик, кисло-сладкий гранат",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 7/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20260118163954.png",
+                "manufacturer": "Fern"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\Gletcher.md",
+        "manufacturer": "Gletcher",
+        "info": [
+            {
+                "header": "Milk of amnesia - V.Tropic",
+                "description": " Эль. Слабосладкий. Вкуса эля тут слишком много, на любителя. Не рекомендуется Полное говно",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 4/10\n\tМатвей: 2/10\n\tДмитрий 3/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250528160845.png",
+                "manufacturer": "Gletcher"
+            },
+            {
+                "header": "Gletcher Rouge de fleur (вишня)",
+                "description": " Двоюродный родственник [[Hoegaarden#Вишнёвый]], есть интересные нотки вишни Стоит 200 рублей!!!!!! **Не брать больше одного по финансовым и вкусовым причинам**",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 7/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250514220705.png",
+                "manufacturer": "Gletcher"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\Hoegaarden.md",
+        "manufacturer": "Hoegaarden",
+        "info": [
+            {
+                "header": "Cветлый",
+                "description": " Нормальное светлое пиво без изысков.",
+                "rating": "\n\tПо словам независимых экспертов:\n\t Михаил 6/10\n\t Матвей: 3/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/хугарден светлое.png",
+                "manufacturer": "Hoegaarden"
+            },
+            {
+                "header": "Вишнёвый",
+                "description": " Базовое пиво с кислыми и слегка сладкими нотками вишни",
+                "rating": "\n\tПо словам независимых экспертов:\n\t Михаил 7/10,\n\t Дмитрий 7/10\n\t Матвей: 6/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/хугарден вишня.png",
+                "manufacturer": "Hoegaarden"
+            },
+            {
+                "header": "Грейпфрутовый",
+                "description": " Очень хороший. Пьется даже легче чем [[Hoegaarden#Вишнёвый]], по кондициям схож с [[Балтика#Балтика грейпфрут]], но более насыщенный. Не слишком газированный. Можно со спокойной душой брать несколько таких.",
+                "rating": "\n\tПо словам независимых экспертов:\n\t Михаил 8/10\n\t Дмитрий: 8/10\n\t Матвей: 5/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/хугарден грейпфрут.png",
+                "manufacturer": "Hoegaarden"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\HOLLANDIA.md",
+        "manufacturer": "HOLLANDIA",
+        "info": [
+            {
+                "header": "Грейпфрут",
+                "description": " Достаточно базированный, на уровне балтики грейпфрута. Банка еще такая типо ну всякое разное. Строгая, во.",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 6/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250525230953.png",
+                "manufacturer": "HOLLANDIA"
+            },
+            {
+                "header": "Малина",
+                "description": " В целом как [[Балтика#Балтика малина]]. Ну как минимум малиновый привкус. Банка немного гейская",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 7/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20260118161411.png",
+                "manufacturer": "HOLLANDIA"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\Konix.md",
+        "manufacturer": "Konix",
+        "info": [
+            {
+                "header": "Hefeweizen banana",
+                "description": " Вкус банановой кожуры. Ооооочень мало сахара",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 2/10\n\tДмитрий:  0/10\n\tМатвей: 0/10\n\tНикита: 0/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250528162329.png",
+                "manufacturer": "Konix"
+            },
+            {
+                "header": "Cherry Ruby",
+                "description": "  В целом, стеклянная версия [[Пиво из BEER&FRIES#№7 Cherry Ruby]]  Бонусом идут нотки дерева, грамотная горчинка, в конце легкая сладость на языке. ![[Пиво из BEER&FRIES#№7 Cherry Ruby]]",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 10/10\n\tДмитрий: \n\tНикита:\n\tМатвей: \n\tДаня:\n\tДаня Ф: 8/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250908225458.png",
+                "manufacturer": "Konix"
+            },
+            {
+                "header": "Медовый вайб",
+                "description": " Очень специфическое. Горькое с темным медом. Матв почему-то считает, что [[Маркет (перекресток)#Яблочный полусухой]] горчее, а этот не горький. А я просто хотел выпить чего-то сладкого()",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 4/10\n\tДмитрий:\n\tНикита: \n\tМатвей: 6/10\n\tДаня: 2/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20251104192336.png",
+                "manufacturer": "Konix"
+            },
+            {
+                "header": "Малина (Framboise)",
+                "description": " Малина как в [[Балтика#Балтика малина]] + алкогольная горчинка и не такой газированный.",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 7/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20251104193224.png",
+                "manufacturer": "Konix"
+            },
+            {
+                "header": "Чери Черри",
+                "description": " НЕ ПУТАТЬ С [[Konix#Cherry Ruby]] Конкретно это - фруктовое пиво.  Фруктовый аромат. Средне-сильно газ. Похож на [[Hoegaarden#Вишнёвый]] по своей природе. Кислинка, потом мягкая горчинка. В послевкусии фруктовый чинащ",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 6.5/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20251104194014.png",
+                "manufacturer": "Konix"
+            },
+            {
+                "header": "Cassis ruby",
+                "description": " Хорош, чувствуется насыщенная черная смородина, больше кислая, чем сладкая, + с легкой горчинкой",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 8/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20260118164307.png",
+                "manufacturer": "Konix"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\Kozel.md",
+        "manufacturer": "Kozel",
+        "info": [
+            {
+                "header": "Светлый козел",
+                "description": " Пиво как пиво, желательно не брать больше одного.",
+                "rating": " \n\tПо словам независимого экспертов:\n\t Михаил 7/10\n\t Дмитрий: 0/10\n\t Матвей: 4/10\n\t \n",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/козел светлое.png",
+                "manufacturer": "Kozel"
+            },
+            {
+                "header": "Светло-темный козел",
+                "description": " Хороший баланс между светом и тьмой можно смело брать 2.",
+                "rating": "\n\tПо словам независимого экспертов:\n\t Михаила 8/10\n\t Матвей: 5/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/козел темно-светлое.png",
+                "manufacturer": "Kozel"
+            },
+            {
+                "header": "Темный козел",
+                "description": " Отличное тёмное пиво",
+                "rating": "\n\tПо словам независимых экспертов:\n\t Михаила 9/10,\n\t Фраля 9/10\n\t Матвей: 7/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/козел темное.png",
+                "manufacturer": "Kozel"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\Medovarus.md",
+        "manufacturer": "Medovarus",
+        "info": [
+            {
+                "header": "Яблочный полусладкий",
+                "description": " При попадании на язык есть оттенок меда. В послевкусии тоже есть мед. Небольшая кислинка, сладости больше. Почти не горчит.",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 8/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250729105720.png",
+                "manufacturer": "Medovarus"
+            },
+            {
+                "header": "Черносмородиновый ламбик",
+                "description": " К сожалению, ОЧЕНЬ ДАЛЁК от своих черносмородиновых сородичей ([[Пиво из BEER&FRIES#№27 Cider black currant]] и [[ZB Frizzante#ROSSO SEMI-DOLCE]]) Ещё раз ДАЛЁК Т.е. фигня Резко отдает в сторону конфет (леденцов) со вкусом черной смородины. На этом фоне очень трудно выделить мед, максимум небольшое послевкусие. Сладко",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 5/10 \n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250729105842.png",
+                "manufacturer": "Medovarus"
+            },
+            {
+                "header": "Вишневый крик",
+                "description": " Мёд + [[Phoenix#Phoenix вишня]]. Норм. ",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 7.5/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250729110207.png",
+                "manufacturer": "Medovarus"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\Nemiroff.md",
+        "manufacturer": "Nemiroff",
+        "info": [
+            {
+                "header": "Banana  Rum Lime Soda",
+                "description": " Банан чиназес Много лайма",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 6/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Banana  Rum Lime Soda.png",
+                "manufacturer": "Nemiroff"
+            },
+            {
+                "header": "Pineapple Rum  Coconut soda",
+                "description": " Уверенный чиназес По сути пина-колада  Ну по цвету как голубая лагуна чисто для легко",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 5/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Немироф Pineapple.png",
+                "manufacturer": "Nemiroff"
+            },
+            {
+                "header": "Ежевика ром лайм сода",
+                "description": " 7° Кислосладкий Ежевика Есть легкая ежевичная горчина Либо я путаю с дополнительными градусами",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 8/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250514221555.png",
+                "manufacturer": "Nemiroff"
+            },
+            {
+                "header": "Mojito (rum lime mint soda)",
+                "description": " как магазинный мохито только алкогольный. Норм",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 6/10\n\tНикита: 6/10\n\tМатвей: 4/10\n\tДмитрий: 4/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250528180436.png",
+                "manufacturer": "Nemiroff"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\Phoenix.md",
+        "manufacturer": "Phoenix",
+        "info": [
+            {
+                "header": "Феникс Грейпфрут маракуйа",
+                "description": " Тропический чиназесик",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 7/10\n\tМатвей: 6/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250609200948.png",
+                "manufacturer": "Phoenix"
+            },
+            {
+                "header": "Phoenix Манго чили",
+                "description": " Манго норм чили еле-еле (нотки) (чем больше пьешь тем больше чувствуется) Результат: норм + прикольно + можно брать",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 6/10\n\tДмитрий: 8/10\t",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250508233401.png",
+                "manufacturer": "Phoenix"
+            },
+            {
+                "header": "Phoenix вишня",
+                "description": " На удивление достойно  Сладкая вишня, есть горчинка Немного смахивает на кондитерскую вишню Можно 1 брать уверенно Вторую хз, но не смертельно",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 6.5/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/феникс фищня.png",
+                "manufacturer": "Phoenix"
+            },
+            {
+                "header": "Феникс клубника",
+                "description": " Больше отдает земляники Если хочется вайба на даче у бабушки, брать не больше 1",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 5/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250609201625.png",
+                "manufacturer": "Phoenix"
+            },
+            {
+                "header": "Феникс кокос",
+                "description": " Если очень хочется баунти На любителя",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 4.5/10\n\tМатвей:\n\tНикита: ",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250609201743.png",
+                "manufacturer": "Phoenix"
+            },
+            {
+                "header": "Феникс виноград мандарин",
+                "description": " Весьма достойно. Достаточно сбалансированное сочетание винограда с мандаринчиком. Имеет некоторое сходство с виноградным соком.",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 7/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250612001725.png",
+                "manufacturer": "Phoenix"
+            },
+            {
+                "header": "Феникс гранат",
+                "description": " Гранатик. Нормальный. Сладенький с кислинкой. (а какой нет?)",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 7/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250612002114.png",
+                "manufacturer": "Phoenix"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\Relax.md",
+        "manufacturer": "Relax",
+        "info": [
+            {
+                "header": "Мохито",
+                "description": " Сладкий, слабогазированный. Потом вкус мохито как обычный магазинный лимонад и немного кислинки.",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 5.5/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250729130712.png",
+                "manufacturer": "Relax"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\Royal.md",
+        "manufacturer": "Royal",
+        "info": [
+            {
+                "header": "Груша",
+                "description": " Не слишком газированный, более натуральная груша, сладкая",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 7/10\n\tДмитрий: 9/10\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250729101619.png",
+                "manufacturer": "Royal"
+            },
+            {
+                "header": "Мёд абрикос",
+                "description": " Мёёёёд по телу. МЁЁЁЁЁЁД",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 8.5/10\n\tДмитрий: 10/10\n\tНикита:\n\tМатвей:\n\tДаня:\n\tДаня Ф: 10/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250729101729.png",
+                "manufacturer": "Royal"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\Secret Garden.md",
+        "manufacturer": "Secret Garden",
+        "info": [
+            {
+                "header": "Яблоко",
+                "description": " Очень сладкий, сравним с [[Chesters#Честерс груша]]",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 6/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20260118163604.png",
+                "manufacturer": "Secret Garden"
+            },
+            {
+                "header": "Mead Northern berries",
+                "description": " Мёд есть, ощущаются легкие нотки клюквы. (Изначально я перепутал и взял матвеевский [[Kozel#Темный козел]], глотнул и думаю ... какой-то странный мёд. Потом ещё глоток... не сладкий совершенно чё за фигня...)",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил:\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/",
+                "manufacturer": "Secret Garden"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\Shpaten.md",
+        "manufacturer": "Shpaten",
+        "info": [
+            {
+                "header": "Обычный",
+                "description": " Мужицкое пиво. База база база",
+                "rating": "\n\tПо словам независимых экспертов:\n\tНикита: 9/10\n\tМихаил: 6/10\n\tМатвей: 7/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250528144943.png",
+                "manufacturer": "Shpaten"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\ST VIONNET.md",
+        "manufacturer": "ST VIONNET",
+        "info": [
+            {
+                "header": "Яблочный сладкий",
+                "description": "  Очень сладкое яблоко, скорее как красное. Сильногазированный. Горечи нет, есть только яблочный привкус",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 6.5/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20251104192840.png",
+                "manufacturer": "ST VIONNET"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\Vella pinta.md",
+        "manufacturer": "Vella pinta",
+        "info": [
+            {
+                "header": "Pisner",
+                "description": " Норм светлое пиво",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 7/10\n\tДмитрий:\n\tНикита: 8/10\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250908223126.png",
+                "manufacturer": "Vella pinta"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\Yablokov.md",
+        "manufacturer": "Yablokov",
+        "info": [
+            {
+                "header": "Зеленое яблоко",
+                "description": " Полусухой игристый фруктовый Необычное, несколько хуже [[Маркет (перекресток)#Яблочный полусухой]] Легкая кислинка. Горчинка в сторону шампанского. Вкусовщина.",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 6/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/",
+                "manufacturer": "Yablokov"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\ZB Frizzante.md",
+        "manufacturer": "ZB Frizzante",
+        "info": [
+            {
+                "header": "ROSSO SEMI-DOLCE",
+                "description": " Что-то на грани. Двоюродный брат [[Пиво из BEER&FRIES#№27 Cider black currant]]. Но более газированный. Можно взять бутылочку.",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 8/10 (грань хайпа)",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250525231547.png",
+                "manufacturer": "ZB Frizzante"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\Балтика.md",
+        "manufacturer": "Балтика",
+        "info": [
+            {
+                "header": "Балтика грейпфрут",
+                "description": " Классика среди нулевок, грейпфрутик, к употреблению рекомендуется",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 6/10\n\tМатвей: 9/10\n\tДмитрий: 7/10\n\tНикитий: 8/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Балтика 0 грейпфрут.png",
+                "manufacturer": "Балтика"
+            },
+            {
+                "header": "Балтика вишня",
+                "description": " Достаточно сладкая вишня. Но лучше не брать больше 1, возьмите в довесок что-нибудь другое",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 7/10\n\tМатвей: 6/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Балтика 0 Вишня.png",
+                "manufacturer": "Балтика"
+            },
+            {
+                "header": "Балтика малина",
+                "description": " Достаточно сладкая, малина определенно есть.",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 7/10\n\tНикита: 6/10 (твердо)\n\t",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Балтика 0 малина.png",
+                "manufacturer": "Балтика"
+            },
+            {
+                "header": "Балтика граната",
+                "description": " Кому-то заходит, кому-то нет. Нормальный баланс сладкого и кислого, достаточно насыщенный гранат. ",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 8/10 (готов взять хоть 3 таких)\n\tМатвей: 2/10\n\tНикита: 5/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Балтика 0 гранат.png",
+                "manufacturer": "Балтика"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\Волковская  пивоварня.md",
+        "manufacturer": "Волковская  пивоварня",
+        "info": [
+            {
+                "header": "Вишневый эль",
+                "description": " Умеренно кислая вишня. Послевкусие как у эля (некоторая вязкость и горечь, отличимая от пивной)",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 7/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Волковская пивоварня Вишневый Эль.png",
+                "manufacturer": "Волковская  пивоварня"
+            },
+            {
+                "header": "Неправильный мёд",
+                "description": " Почти не горький, есть некоторый вайб медовухи, мед определенно чувствуется",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 5.5/10\n\tМатвей: 5/10\n\tНикита: 6.5/10\n\tДмитрий: ",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Волковская пивоварня медовыха Неправильный мёд.png",
+                "manufacturer": "Волковская  пивоварня"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\Закон Ньютона.md",
+        "manufacturer": "Закон Ньютона",
+        "info": [
+            {
+                "header": "",
+                "description": " Чёрная смородина. БУКВАЛЬНО ОТЖАЛИ ЯГОДЫ ЧЕРНОЙ СМОРОДИНЫ. Даст прикурить таким ветеранам как [[Пиво из BEER&FRIES#№27 Cider black currant]], [[Konix#Cassis ruby]] ",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 10/10\n\tДмитрий: 9/10\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Закон Ньютона сидр полусладкий черная смородина.png",
+                "manufacturer": "Закон Ньютона"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\Заповедник.md",
+        "manufacturer": "Заповедник",
+        "info": [
+            {
+                "header": "Абанамат (яблочный сухой)",
+                "description": " НОЛЬ сахара, небольшая кислинка. Дает освежающий эффект. Более газированный. Небольшая кислинка в конце. Описание напитка из меню решает. \"...яблоки для которого собраны непосредственно на территории и в окрестностях Мемориального музея-заповедника А.С. Пушкина \"Михайловское\" \".",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 6.5/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Заповедник сидр Абанамат.png",
+                "manufacturer": "Заповедник"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\Крушовице.md",
+        "manufacturer": "Крушовице",
+        "info": [
+            {
+                "header": "Светлое",
+                "description": " Среди светлого пива полный проходняк, слишком горький и слабо выраженный вкус.",
+                "rating": "\n\tПо словам независимых экспертов:\n\t Михаил 4/10\n\t Матвей: 5/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Крушовице светлое.png",
+                "manufacturer": "Крушовице"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\ЛIДСКАЕ.md",
+        "manufacturer": "ЛIДСКАЕ",
+        "info": [
+            {
+                "header": "Коллекция Майстра. Вечер в Брюгге (вишня)",
+                "description": " Написано, что это темное пиво с вишневым соком. В целом, соответствует своему описанию. Горьковатое темное пиво. Среднегазированный. Вишня похожа на [[Hoegaarden#Вишнёвый]]  Брать чисто чтоб попробовать",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 5/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Лидскае темное пиво коллекция майстра (вишня).png",
+                "manufacturer": "ЛIДСКАЕ"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\Маркет (перекресток).md",
+        "manufacturer": "Маркет (перекресток)",
+        "info": [
+            {
+                "header": "Яблочный полусухой",
+                "description": " Без добавления сахара. Чисто кислый яблочный. Умеренно газированный. Зеленое яблоко чувствуется. Роднится с [[Double Tree#Зеленое яблоко]] и [[DaDa#Сидр №3. Яблочный полусладкий.]]",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 8/10\n\tДмитрий: 6/10\n\tНикита: за рулем\n\tМатвей: 2/10\n\tДаня: 7/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Маркет (перекресток) сидр яблочный полусухой.png",
+                "manufacturer": "Маркет (перекресток)"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\Мистер лис.md",
+        "manufacturer": "Мистер лис",
+        "info": [
+            {
+                "header": "Яблоко",
+                "description": " Весьма достойный сидр, недорогой, по вкусу как хорошее красное яблоко (которое сладкое, умеренно кислое и рыхлое). Можно взять и несколько, но тут как по вкусу",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 7.5/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Мистер лис сидр яблоко.png",
+                "manufacturer": "Мистер лис"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\Необычные.md",
+        "manufacturer": "Необычные",
+        "info": [
+            {
+                "header": "Медовуха Вайлд Хиллс Вишня, Гранат И Специи",
+                "description": " Гранат и специи. Интересное сочетание.",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 8/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня: (уточнить, вроде понравилось)",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Wild Hills Медовуха вишня, гранат и специи.png",
+                "manufacturer": "Необычные"
+            },
+            {
+                "header": "Сидр Гравити Проджект Смоки",
+                "description": " Копченый, вишенка, несколько специфический. Скорее чисто на попробовать.",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 7/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Гравити project сидр smoky (копченый).png",
+                "manufacturer": "Необычные"
+            },
+            {
+                "header": "mille bolle red sweet",
+                "description": " Фруктовый, больше сладкий, слабогазированный Без горчинки, легкий фруктовый аромат. На треть как [[Пиво из BEER&FRIES#№27 Cider black currant]]",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 6.5/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/mille bolle сидр red sweet.png",
+                "manufacturer": "Необычные"
+            },
+            {
+                "header": "Possman Rose",
+                "description": "  Слабенькое. Кислосладное. Проходняк, но больно дорогой",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 6/10\n\tДмитрий: 6/10\n\tНикита:\n\tМатвей: 6/10\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Possman Rose (сидр).png",
+                "manufacturer": "Необычные"
+            },
+            {
+                "header": "Бродилка Полусухой",
+                "description": " Дефолт, немного гуще и насыщеннее",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 7/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Бродилка сидр полусухой.png",
+                "manufacturer": "Необычные"
+            },
+            {
+                "header": "Очаково Д&Т Грейпфрут",
+                "description": " Грейпфрут с алкогольным квасов. Я видел всё. Вроде и вкусно, а вроде и потряхивает. И вообще он прозрачный, хотя я ожидал бы цвет кваса... На любителя",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 5.5/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Очаково Д&Т Грейпфрут (джин-тоник).png",
+                "manufacturer": "Необычные"
+            },
+            {
+                "header": "kingdom of belgium",
+                "description": " ОКнорм",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 6/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/kingdom of belgium.png",
+                "manufacturer": "Необычные"
+            },
+            {
+                "header": "Harbin Imported premium lager",
+                "description": " Норм. Чисто с раменом ааааам АМ АМ ааам",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 7/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20260118163044.png",
+                "manufacturer": "Необычные"
+            },
+            {
+                "header": "Saldens Chili extra hot ed",
+                "description": " Томатный, приемлемо острый. Оправдывает ожидания",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 8/10\n\tДмитрий: 10/10\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20260118164129.png",
+                "manufacturer": "Необычные"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\Пиво из BEER&FRIES.md",
+        "manufacturer": "Пиво из BEER&FRIES",
+        "info": [
+            {
+                "header": "№27 Cider black currant",
+                "description": " Тотальный чиназес. В целом-то это черная смородина, но это не главное. Это сочетание сахара надо попробовать.",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 9/10\n\tМатвей: 8/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250525231834.png",
+                "manufacturer": "Пиво из BEER&FRIES"
+            },
+            {
+                "header": "№7 Cherry Ruby",
+                "description": " Истинная грань хайпа (типо как истинная грань ночи в террарии). Самое кислое из того что доводилось пробовать. Это тот сидр который вам так и так придется растянуть минут на 15-20. Вишня увереннейшая.  Но и стоит 350 Rub. Обнаружена версия в стекле от konix",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 10/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/",
+                "manufacturer": "Пиво из BEER&FRIES"
+            },
+            {
+                "header": "№24 Watermelon cider",
+                "description": " Ненавязчивый арбузик. Не противно, но и не что-то выдающееся. На пробу можно.",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 5/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250525232532.png",
+                "manufacturer": "Пиво из BEER&FRIES"
+            },
+            {
+                "header": "№25 Banana Kraken",
+                "description": " Вкус банановой кожуры. Ооооочень мало сахара. Двоюродный брат [[Konix#Hefeweizen banana]]",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 3/10",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/",
+                "manufacturer": "Пиво из BEER&FRIES"
+            },
+            {
+                "header": "№20 Томатный гезе",
+                "description": " Кислый томатный среднегазированный. Ок норм вкусовщина",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 6/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/",
+                "manufacturer": "Пиво из BEER&FRIES"
+            },
+            {
+                "header": "№11 sour flow",
+                "description": " Младший брат вишни. Просто кислый среднегазированный. Про вишню сказал для примера, так то не понятно че за фрукт. Просто написано \"фруктовый\"",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 7.5/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/",
+                "manufacturer": "Пиво из BEER&FRIES"
+            },
+            {
+                "header": "№13 Traditional mead",
+                "description": " Разбавленная суздальская медовуха",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 6/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/",
+                "manufacturer": "Пиво из BEER&FRIES"
+            },
+            {
+                "header": "№24 Cherry caramel",
+                "description": " (Возможно они поменяли нумерацию, не путать с [[Пиво из BEER&FRIES#№24 Watermelon cider]] по номеру) Кондитерская вишня с достаточной кислинкой. Карамельные нотки. Цвет соответствует. Послевкусие скорее черешневое в сторону легкой горечи.",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 8/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/",
+                "manufacturer": "Пиво из BEER&FRIES"
+            },
+            {
+                "header": "№10 Raspberry mint mead",
+                "description": " Насыщенный клубничный вкус. По насыщенности эквивалентно [[Пиво из BEER&FRIES#№7 Cherry Ruby]]. Ценник соответствующий (350)",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 8/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/",
+                "manufacturer": "Пиво из BEER&FRIES"
+            },
+            {
+                "header": "№18 Varka Premium Lager",
+                "description": " Норм лагер (кисленький, почти не горький)",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 7/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/",
+                "manufacturer": "Пиво из BEER&FRIES"
+            },
+            {
+                "header": "№12 Munich helles",
+                "description": " Такой же лагер, менее кислый, более горький",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 6.5/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/",
+                "manufacturer": "Пиво из BEER&FRIES"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\Пиво из Бочонка.md",
+        "manufacturer": "Пиво из Бочонка",
+        "info": [
+            {
+                "header": "",
+                "description": " ",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил:\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/",
+                "manufacturer": "Пиво из Бочонка"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\Пиво из Пивальди.md",
+        "manufacturer": "Пиво из Пивальди",
+        "info": [
+            {
+                "header": "Лагер золотой",
+                "description": " Норм. Лагер как лагер",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 7/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20260118163405.png",
+                "manufacturer": "Пиво из Пивальди"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\Пиво из Рокет Сити (Рокет паб).md",
+        "manufacturer": "Пиво из Рокет Сити (Рокет паб)",
+        "info": [
+            {
+                "header": "№ 29 Сидр полусухой",
+                "description": " Дефолтный полусухой сидр со всеми вытекающими типо горчинки. Сорт яблок - скорее антоновка",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 7/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20260118161941.png",
+                "manufacturer": "Пиво из Рокет Сити (Рокет паб)"
+            },
+            {
+                "header": "№9 Вишневый эль",
+                "description": "  Норм. Кислый, почти не сладкий",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 8/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/",
+                "manufacturer": "Пиво из Рокет Сити (Рокет паб)"
+            },
+            {
+                "header": "№31 Хамовники Азотный лагер (Кислородный (азотный) темный стаут ??)",
+                "description": " (второе название это так сказал женя. Возможно, это не №31) Прикольно, лучше пить пока пенный (999999 пузырьков). А то потом превратится в дефолтный. Как и все стауты отдает шоколадом как будто (я так считаю -М).",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 7/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/",
+                "manufacturer": "Пиво из Рокет Сити (Рокет паб)"
+            },
+            {
+                "header": "№15 Вареная сгущенка",
+                "description": " Стаут, сгущенка, чиназес",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 7/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/",
+                "manufacturer": "Пиво из Рокет Сити (Рокет паб)"
+            },
+            {
+                "header": "Томатный GOSE",
+                "description": " Томатный сок алкогольный",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 7/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/",
+                "manufacturer": "Пиво из Рокет Сити (Рокет паб)"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\Спар.md",
+        "manufacturer": "Спар",
+        "info": [
+            {
+                "header": "Яблочный полусладкий",
+                "description": "  Легкая кислинка со сладостью и горчинкой, которые в купе с легкой газированностью дают пародию на яблочное пюре. Дальний родственник [[DaDa#Сидр №3. Яблочный полусладкий.]]",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 6/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250729105328.png",
+                "manufacturer": "Спар"
+            }
+        ]
+    },
+    {
+        "path": "C:/Users/Mihail/PycharmProjects/django/metanit\\hello\\static\\webdav_obs\\Pendosaytina`s Obsidian\\Увеселительные напитки\\Степь и ветер.md",
+        "manufacturer": "Степь и ветер",
+        "info": [
+            {
+                "header": "Вишня мёд",
+                "description": " Оправдывает своё название. Начало вишневое, потом уход в мед с оттенками вишни. Соответственно не слишком кислый, приятно сладкий. Газированность умеренная. Найти продукцию производителя тяжелее, чем у остальных (см. https://stepiveter.ru/#about)",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 10/10\n\tДмитрий: 8/10\n\tНикита:\n\tМатвей: 8/10\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250729103444.png",
+                "manufacturer": "Степь и ветер"
+            },
+            {
+                "header": "Мёд ежевика",
+                "description": " Насыщенная ежевика. Грамотно кисло-сладкая. Соответствующий цвет. Есть даже легкая ежевичная вязкость",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 9/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20250908223007.png",
+                "manufacturer": "Степь и ветер"
+            },
+            {
+                "header": "Ежевика Черная смородина",
+                "description": " Легкие медовые нотки с ежевичной кислинкой. Немного аромата черной смородины. Сильногазированное, мелкие пузырьки. Очень хорошо пьётся.",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 9/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20251104192222.png",
+                "manufacturer": "Степь и ветер"
+            },
+            {
+                "header": "Смузи клубника банан клюква",
+                "description": " Вкусный, умеренно газированный, густоватый, цвет и вкус соответствуют",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 8/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20251104202826.png",
+                "manufacturer": "Степь и ветер"
+            },
+            {
+                "header": "Полусухой мёд (draft extra hopped)",
+                "description": " Я бы сравнил с горьковатым пивом, несколько в сторону эля. Ну и привкус меда.",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 6.5/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20251104204203.png",
+                "manufacturer": "Степь и ветер"
+            },
+            {
+                "header": "Мед корица гвоздика (Медовуха - Меломель)",
+                "description": " Гвоздика на любителя, сразу предупреждаю. Ингредиенты чувствуются умеренно. ",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 6.5/10\n\tДмитрий: 5/10\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20260118164629.png",
+                "manufacturer": "Степь и ветер"
+            },
+            {
+                "header": "Смузи Яблоко манго лайм кармадон",
+                "description": " Яблочное пюре смузи и всё остальное чиназес",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 9/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20260118165339.png",
+                "manufacturer": "Степь и ветер"
+            },
+            {
+                "header": "Черная смородина мёд",
+                "description": " В целом вкусно. Хорош.",
+                "rating": "\n\tПо словам независимых экспертов:\n\tМихаил: 8/10\n\tДмитрий:\n\tНикита:\n\tМатвей:\n\tДаня:",
+                "image": "webdav_obs/Pendosaytina`s Obsidian/img/Pasted image 20260118165330.png",
+                "manufacturer": "Степь и ветер"
+            }
+        ]
+    }
+]

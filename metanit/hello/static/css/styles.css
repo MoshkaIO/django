@@ -33,6 +33,7 @@ padding: 1em;
 
 .manufacturer_li{
 margin: 0.5em;
+list-style-type: "🏭🍾 ";
 }
 
 .manufacturer_link{
@@ -46,6 +47,7 @@ color: #494D5F;
 
 .pv_li{
 margin: 0.25em;
+list-style-type: "🍺 ";
 }
 
 .pv_link{
