@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Контакты{% endblock title %}
+{% block header %}Контакты{% endblock header %}
+
+{% block content %}
+<div class="pv_page_default_wrap_vert">
+    <div class="pv_page_default_wrap_horiz">
+        {% include "just_block.html" with text_block_list=text_block_list %}
+    </div>
+</div>
+{% endblock content %}

@@ -10,9 +10,16 @@
 <body>
     {% include "header.html"  %}
 <!--Это временный макет, общий для всех страниц-->
+    <div class="content">
     <h1>{% block header %}Default header{% endblock header %}</h1>
     <div>{% block content%}Default content{% endblock content %}</div>
-    {% include "footer.html"  %}
+    </div>
+
+<footer role="contentinfo">
+        {% include "footer.html"  %}
+    </footer>
+
 
 </body>
+
 </html>

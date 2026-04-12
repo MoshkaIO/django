@@ -1,5 +1,7 @@
 import os.path
 
+from django.utils.lorem_ipsum import paragraph
+
 try:
     from django.conf import settings
 except Exception:
@@ -24,6 +26,24 @@ def t_1():
             # print(analyse_pv_result)
 
     return
+
+
+def get_manufacturer_info(manufacturer_name: str):
+    """
+    Возвращает структуру с информацией о производителе
+    :param manufacturer_name: (str) Название производителя
+    :return:
+    """
+    return get_info_md_filename(manufacturer_name)
+
+
+def get_manufacturer_markdown(manufacturer_name: str):
+    """ Возвращает markdown текст для производителя"""
+    base_dir = settings.BASE_DIR
+    path = f"{base_dir}/hello/static/webdav_obs/Pendosaytina`s Obsidian/Увеселительные напитки/{manufacturer_name}.md"
+    markdown_str = get_file(path)
+    markdown_str = markdown_str.replace("\n", "<br>")
+    return markdown_str
 
 def get_info_md_filename(filename: str):
     """Получает всю информацию из файла md с таким именем"""
@@ -78,7 +98,7 @@ def add_manufacturer(dict_list: list[dict], manufacturer: str):
 
 def get_pv_info_list(full_content: str) -> list:
     """
-    Собирает всю информацию о всех pv в тексте
+    Собирает всю информацию о всех pv в тексте markdown
 
     :param full_content (str): Текст с информацией о нескольких pv
     :return (list[dict{str}]: Собранная информация о pv
@@ -127,6 +147,7 @@ def analyse_pv_content(pv_part: str) -> dict:
     pv_rating = get_rating(pv_part)
     pv_image = get_image(pv_part)
 
+    pv_descr = replace_markdown_links(pv_descr)
 
     result["header"] = pv_header
     result["description"] = pv_descr
@@ -203,6 +224,39 @@ def get_rating_pos(pv_info_md: str):
 def get_photo_pos(pv_info_md: str) -> int:
     """ Возвращает позицию фотографии в тексте"""
     return pv_info_md.find("Фото:")
+
+
+def replace_markdown_links(markdown_str: str, base_link="pv_info")->str:
+    """ Заменяет ссылки markdown на html"""
+    while "[[" in markdown_str:
+        begin_pos = markdown_str.find("[[")
+        end_pos = markdown_str.find("]]")
+        content = markdown_str[begin_pos+2:end_pos]
+        markdown_link = markdown_str[begin_pos:end_pos+2]
+        part_list = content.split("#")
+        if len(part_list)==1:
+            if "|" in part_list[0]:
+                parts_lvl2 = part_list[0].split("|")
+                page_str = parts_lvl2[0]
+                text = parts_lvl2[1]
+                link = f"<a href=\"/{base_link}/{page_str}/\">{text}</a>"
+            else:
+                link = f"<a href=\"/{base_link}/{part_list[0]}/\">{part_list[0]}</a>"
+        elif len(part_list)==2:
+            if "|" in part_list[1]:
+                parts_lvl2 = part_list[1].split("|")
+                header = parts_lvl2[0]
+                text = parts_lvl2[1]
+                link = f"<a href=\"/{base_link}/{part_list[0]}/{header}/\">{text}</a>"
+            else:
+                link = f"<a href=\"/{base_link}/{part_list[0]}/{part_list[1]}/\">{part_list[1]}</a>"
+        else:
+            link=""
+
+        markdown_str = markdown_str.replace(markdown_link, link)
+
+    return markdown_str
+
 
 if __name__ == "__main__":
     t_1()

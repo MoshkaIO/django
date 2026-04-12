@@ -1,0 +1,14 @@
+<div class="block_fat">
+    <div class="text_block" >
+        {% for text_block in text_block_list %}
+        <h3> {{text_block.title}}</h3>
+        {% for paragraph in text_block.paragraph_list %}
+        <p> {{paragraph|safe}}</p>
+        {% endfor %}
+        {% empty %}
+        <p> Ошибка загрузки текстов</p>
+        {% endfor %}
+    </div>
+
+
+</div>

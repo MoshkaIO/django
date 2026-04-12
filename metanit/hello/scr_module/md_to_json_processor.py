@@ -85,5 +85,6 @@ def run_md_process(base_dir):
 
 
 
+
 if __name__ == "__main__":
     run_md_process("C:/Users/Mihail/PycharmProjects/django/metanit")

@@ -1,7 +1,18 @@
 <div class="page_header">
-    <div><a href="/">Главная</a> | <a href="/contacts">Контакты</a></div>
-    <h5> Отладочные ссылки</h5>
-    <div><a href="/test_pv">Общий тест считывания pv</a> | <a href="/test pv templates"> Тест шаблонов</a></div>
-    <p> Это содержимое хедера, общее для всех страниц</p>
+    {% load static %}
+
+    <div class="pv_page_default_wrap_horiz">
+    <img class="logo_image" src="{% static "images//tank_logo.png" %}" alt="Лого.пнг">
+    <h3> Четкая братва CORP</h3>
+    </div>
+<!--    <div class="pv_page_default_wrap_horiz">-->
+
+    <div><a class="manufacturer_link" href="/">Главная</a> |
+        <a  class="manufacturer_link" href="/pv_info">Список pv</a>|
+        <a class="manufacturer_link" href="/contacts">Контакты</a></div>
+<!--    </div>-->
+
+<!--    <div><a href="/test_pv">Общий тест считывания pv</a> | <a href="/test pv templates"> Тест шаблонов</a></div>-->
+
 </div>
 <!--Это временное содержимое хедера-->
