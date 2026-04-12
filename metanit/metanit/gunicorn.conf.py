@@ -1,3 +1,2 @@
-bind = "0.0.0.0:80"
-workers = 3
+bind = "0.0.0.0:8234"
 accesslog = "-"
