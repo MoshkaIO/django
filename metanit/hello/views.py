@@ -1,9 +1,10 @@
 from .models import Person
+from django.core.exceptions import ObjectDoesNotExist, MultipleObjectsReturned
 
-people = Person.objects.bulk_create([
-    Person(name="Kate", age=24),
-    Person(name="Ann", age=21),
-])
-
-for person in people:
-    print(f"{person.id}. {person.name}")
+try:
+    tom = Person.objects.get(name="Tom")  # MultipleObjectsReturned
+    alex = Person.objects.get(name="Alex")  # ObjectDoesNotExist
+except ObjectDoesNotExist:
+    print("Объект не сушествует")
+except MultipleObjectsReturned:
+    print("Найдено более одного объекта")
