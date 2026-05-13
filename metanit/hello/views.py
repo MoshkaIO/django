@@ -1,8 +1,9 @@
 from .models import Person
 
+people = Person.objects.bulk_create([
+    Person(name="Kate", age=24),
+    Person(name="Ann", age=21),
+])
 
-tom = Person(name="Tom", age=23)
-tom.save()
-
-
-
+for person in people:
+    print(f"{person.id}. {person.name}")
