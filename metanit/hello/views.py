@@ -1,7 +1,12 @@
 from .models import Person
 
-people = Person.objects.filter(age=23)
-# использование нескольких критериев
-people2 = Person.objects.filter(name="Tom", age=23)
+people = Person.objects.in_bulk()
+for id in people:
+    print(people[id].name)
+    print(people[id].age)
 
-print(people)
+# получаем объекты с id=1 и id=3
+people2 = Person.objects.in_bulk([1, 3])
+for id in people2:
+    print(people2[id].name)
+    print(people2[id].age)
