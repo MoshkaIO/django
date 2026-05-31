@@ -1,8 +1,11 @@
 from django.shortcuts import render
 from .scr_module import md_work, md_work_2
 from .scr_module import text_finder
+from .models_module import manufacturer_pv_work
 from django.http import JsonResponse
 from django.http import HttpResponse
+
+from .models import Manufacturer, Pv
 
 def index(request):
     header = "Главная"
@@ -52,15 +55,19 @@ def pv_manufacturer_page_name(request, pv_manufacturer):
     return render(request, "pv_list_page.html", context=context)
 
 
-def pv_page_name(request, pv_manufacturer, pv_name):
+def pv_page_name(request, pv_manufacturer_name, pv_name):
     """  Страница с информацией информации о pv. Используются шаблоны"""
     # header = "Double Tree"
-    header = pv_manufacturer
+    header = pv_manufacturer_name
     pv_search_result = md_work_2.get_manufacturer_info(header)
     pv_info = {}
     for pv in pv_search_result:
         if pv["header"] == pv_name:
             pv_info = pv
+    context = {"header": pv_name, "title": pv_name, "pv_info": pv_info}
+
+    pv_model = manufacturer_pv_work.find_pv_with_manufacturer(pv_manufacturer_name, pv_name)
+    pv_info={"header": pv_model.name, "manufacturer": ""} #TODO доделать преобразование (временная мера)
     context = {"header": pv_name, "title": pv_name, "pv_info": pv_info}
     return render(request, "pv_page.html", context=context)
 

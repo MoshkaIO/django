@@ -61,7 +61,11 @@ def get_full_info(content_dict_list: list[dict])-> list[dict]:
 
 
 def run_md_process(base_dir):
-    """ Запуск процесса анализа"""
+    """
+    Запуск процесса анализа
+
+    Составляет 2 больших json файла по содержимому хранилища obsidian
+    """
     # try:
     #     base_dir = settings.BASE_DIR
     # except Exception as e:
