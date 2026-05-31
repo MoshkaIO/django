@@ -56,6 +56,7 @@ def get_info_md_filename(filename: str):
     return result
 
 def get_link_struct():
+    """ Составляет структуру из всех производителей и их pv"""
     result_list = []
     json_content = get_full_json_dict()
     for manufacturer in json_content.keys():

@@ -13,7 +13,6 @@ def index(request):
     text_block_list = text_finder.get_text_main_page()
     context = {"header": header, "title": title, "text_block_list": text_block_list}
     return render(request, "home_page.html", context=context)
-    # return render(request, "index.html", context={"site": "METANIT.COM"})
 
 def contacts(request):
     """ Страница с контактами"""
@@ -22,7 +21,6 @@ def contacts(request):
     text_block_list = text_finder.get_text_contact_page()
     context = {"header": header, "title": title, "text_block_list": text_block_list}
     return render(request, "home_page.html", context=context)
-    # return render(request, "home_page.html")
 
 def pv_json(request):
     """ Просто страница с фуловым JSON"""
@@ -31,51 +29,32 @@ def pv_json(request):
 def manufacturer_markdown(request, pv_manufacturer:str):
     """Возвращает информацию о производителе в виде markdown"""
     return HttpResponse(md_work_2.get_manufacturer_markdown(pv_manufacturer))
-    # return JsonResponse(md_work_2.get_manufacturer_markdown(pv_manufacturer),
-    #                     json_dumps_params={'ensure_ascii': False}, safe=False)
 
 
-# def pv_page(request):
-#     """ Проверка извлечения информации о pv. Используются шаблоны"""
-#     header = "Double Tree"
-#     header = "Double Tree debug"
-#     pv_search_result = md_work.get_info_md_filename(header)
-#     context = {"header": header, "title": header, "pv_info_list": pv_search_result}
-#     return render(request, "pv_list_page.html", context=context)
+def pv_manufacturer_page_name(request, pv_manufacturer_name):
+    """ Страница с информацией о производителе (все его pv). Используются шаблоны"""
 
+    manufacturer_model = manufacturer_pv_work.find_manufacturer(pv_manufacturer_name)
+    pv_list = manufacturer_pv_work.find_manufacturer_pv_list(pv_manufacturer_name)
+    manufacturer_pv_name_list = manufacturer_pv_work.make_manufacturers_pv_struct()
 
-def pv_manufacturer_page_name(request, pv_manufacturer):
-    """ Страница с информацией о производителе. Используются шаблоны"""
-    # header = "Double Tree"
-    header = pv_manufacturer
-    pv_search_result = md_work_2.get_info_md_filename(header)
-    manufacturer_info_list = md_work_2.get_link_struct()
-    context = {"header": header, "title": header, "pv_info_list": pv_search_result,
-               "manufacturer_info_list": manufacturer_info_list}
+    context = {"header": manufacturer_model.name, "title": manufacturer_model.name, "pv_info_list": pv_list,
+               "manufacturer_info_list":manufacturer_pv_name_list}
+
     return render(request, "pv_list_page.html", context=context)
 
 
 def pv_page_name(request, pv_manufacturer_name, pv_name):
     """  Страница с информацией информации о pv. Используются шаблоны"""
-    # header = "Double Tree"
-    header = pv_manufacturer_name
-    pv_search_result = md_work_2.get_manufacturer_info(header)
-    pv_info = {}
-    for pv in pv_search_result:
-        if pv["header"] == pv_name:
-            pv_info = pv
-    context = {"header": pv_name, "title": pv_name, "pv_info": pv_info}
-
     pv_model = manufacturer_pv_work.find_pv_with_manufacturer(pv_manufacturer_name, pv_name)
-    pv_info={"header": pv_model.name, "manufacturer": ""} #TODO доделать преобразование (временная мера)
-    context = {"header": pv_name, "title": pv_name, "pv_info": pv_info}
+    context = {"header": pv_name, "title": pv_name, "pv_info": pv_model}
     return render(request, "pv_page.html", context=context)
 
 
 def manufacturer_link_page(request):
-    manufacturer_info_list = md_work_2.get_link_struct()
+    manufacturer_pv_name_list = manufacturer_pv_work.make_manufacturers_pv_struct()
     context = {"header": "Производители pv", "title": "Производители pv",
-               "manufacturer_info_list": manufacturer_info_list}
+               "manufacturer_info_list": manufacturer_pv_name_list}
     return render(request, "manufacturer_list_page.html", context=context)
 
 

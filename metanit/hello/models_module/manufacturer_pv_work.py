@@ -12,7 +12,7 @@ def find_pv(name):
         raise Exception("Pv с таким name нету")
 
 
-def find_manufacturer_pv_list(manufacturer_name):
+def find_manufacturer_pv_list(manufacturer_name)->list[Pv]:
     """
     Находит список pv от производителя с таким названием
 
@@ -24,7 +24,7 @@ def find_manufacturer_pv_list(manufacturer_name):
     return pv_list
 
 
-def find_pv_with_manufacturer(manufacturer_name, pv_name):
+def find_pv_with_manufacturer(manufacturer_name, pv_name) ->Pv:
     """
     Находит pv производителя по названию
     :param manufacturer_name: (str) Название производителя
@@ -38,7 +38,7 @@ def find_pv_with_manufacturer(manufacturer_name, pv_name):
     return None
 
 
-def find_manufacturer(name):
+def find_manufacturer(name) -> Manufacturer:
     """
     Находит производителя по названию
 
@@ -53,6 +53,27 @@ def find_manufacturer(name):
     else:
         print("объекты в наборе отсутствуют")
         raise Exception("Manufacturer с таким name нету")
+
+def find_all_manufacturers() -> list[Manufacturer]:
+    """ Возвращает список всех существующих производителей"""
+    return Manufacturer.objects.all()
+
+def make_manufacturers_pv_struct() -> list:
+    """ Составляет структуру из manufacturers и их pv"""
+    result = []
+
+    manufacturer_list = find_all_manufacturers()
+
+    for manufacturer_model in manufacturer_list:
+        manufacturer_pv_list = manufacturer_model.pv_set.all().order_by("name")
+        pv_name_list = []
+        for pv_model in manufacturer_pv_list:
+            pv_name_list.append(pv_model.name)
+
+        pv_name_list.sort()
+        result.append({"manufacturer": manufacturer_model.name, "pv_name_list":pv_name_list})
+
+    return result
 
 
 def create_pv(pv_dict: dict):

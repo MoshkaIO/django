@@ -1,14 +1,14 @@
 <div class="pv_block">
 
-    <h3> {{pv_info.header}}</h3>
+    <h3> {{pv_info.name}}</h3>
     {% load static %}
-    <p> Производитель: {{pv_info.manufacturer}}</p>
-    <p> Ссылка на страницу: <a class="pv_link" href="/pv_info/{{ pv_info.manufacturer }}/{{ pv_info.header }}"> {{pv_info.header}} </a> </li></p>
+    <p> Производитель: {{pv_info.manufacturer.name}}</p>
+    <p> Ссылка на страницу: <a class="pv_link" href="/pv_info/{{ pv_info.manufacturer.name }}/{{ pv_info.name }}"> {{pv_info.name}} </a> </li></p>
     <h3> Описание </h3>
     <div> {{pv_info.description|safe}}</div>
     <h3> Оценка</h3>
     <div> {{pv_info.rating}}</div>
     <h3> Внешний вид</h3>
-    <div><img class="pv_image" src="{% static pv_info.image %}" alt="Здесь должна быть ссылка на изображение pv">
+    <div><img class="pv_image" src="{% static pv_info.image_path %}" alt="Здесь должна быть ссылка на изображение pv">
     </div>
 </div>
