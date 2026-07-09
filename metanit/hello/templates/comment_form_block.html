@@ -1,0 +1,16 @@
+<div class="block_fat">
+    <div class="text_block">
+
+        <div class="comment_form">
+
+            <form method="POST">
+                {% csrf_token %}
+                <table>
+                    {{ comment_form }}
+                </table>
+                <input type="submit" value="Send">
+            </form>
+
+        </div>
+    </div>
+</div>
