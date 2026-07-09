@@ -76,7 +76,7 @@ def make_manufacturers_pv_struct() -> list:
     return result
 
 
-def create_pv(pv_dict: dict):
+def create_pv(pv_dict: dict) ->Pv:
     """
     Создает запись pv на основе словаря
     :param pv_dict: (dict{str}) Словарь с информацией о pv

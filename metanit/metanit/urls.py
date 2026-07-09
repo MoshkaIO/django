@@ -13,6 +13,9 @@ urlpatterns = [
     path("pv_info/<str:pv_manufacturer_name>/", views.pv_manufacturer_page_name),
     path("pv_info/<str:pv_manufacturer_name>/<str:pv_name>/", views.pv_page_name),
     path("pv_info_debug/<str:pv_maker>", views.pv_page_name_debug),
+    path("success/", views.success),
     path("contacts/", views.contacts),
     path('favicon.ico',RedirectView.as_view(url='/static/favicon2.ico')),
+    # path('signup/', views.signup_view, name='signup'),
+    # path('login/', views.login_view, name='login'),
 ]

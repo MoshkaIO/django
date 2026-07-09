@@ -1,0 +1,7 @@
+<div class="comment_list">
+    {% for comment_info in comment_info_list %}
+    {% include "comment_block.html" with comment_info=comment_info %}
+    {% empty %}
+    <p> Здесь пока нет комментариев</p>
+    {% endfor %}
+</div>

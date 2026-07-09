@@ -51,7 +51,7 @@ img{width:350px;}
 h3{color:black}
 
 
-.page_header, .page_footer, .pv_block, .pv_list, .general_link_block, .block_fat{
+.comment_list, .page_header, .page_footer, .pv_block, .pv_list, .general_link_block, .block_fat{
 /* толстый */
 border: 0.5em solid #8458B3;
 background-color: #d0bdf4;
@@ -135,7 +135,7 @@ width: 2em;
 height: 2em;
 }
 
-.pv_block {
+comment_block, .pv_block {
 
 
 margin: 1em;
@@ -145,7 +145,7 @@ height: auto;
 width: 90%;
 }
 
-.pv_list{
+.comment_list, .pv_list{
 
 margin: 1em;
 padding: 1em;

@@ -53,5 +53,5 @@ def get_text_contact_page() -> list[dict]:
                                            "С предложениями и идеями можете обращаться:",
                                            "Тг: @mihailioff    <a href=\"https://t.me/mihailioff\"> (ссылка) </a>",
                                            "Вк: mihailioff <a href=\"https://vk.com/mihailioff\"> (ссылка) </a>"]},
-    ]
+                       ]
     return text_block_list

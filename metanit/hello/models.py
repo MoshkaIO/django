@@ -23,3 +23,22 @@ class Pv(models.Model):
     rating = models.TextField()
     image_path = models.TextField()
     manufacturer = models.ForeignKey(Manufacturer, on_delete = models.PROTECT)
+
+class Comment(models.Model):
+    username = models.CharField(max_length=64)
+    tittle = models.CharField(max_length=64)
+    description = models.TextField()
+    rating = models.IntegerField()
+
+
+# class ratingChoise(models.Model):
+#     # name = models.CharField(max_length=55)
+#     TYPE_SELECT = (
+#         ('0', '0'),
+#         ('1', '1'),
+#         ('2', '2'),
+#         ('3', '3'),
+#         ('4', '4'),
+#         ('5', '5'),
+#     )
+#     gender = models.CharField(max_length=11, choices=TYPE_SELECT)

@@ -1,0 +1,8 @@
+<div class="comment_block">
+
+    <h3> {{comment_info.tittle}}</h3>
+    <h4> Автор: {{comment_info.username}}</h4>
+    {% load static %}
+    <div> {{comment_info.description|safe}}</div>
+    <p> Оценка: {{comment_info.rating}}</p>
+</div>

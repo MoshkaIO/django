@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}{{title}}{% endblock title %}
+{% block header %}{{header}}{% endblock header %}
+
+{% block content%}
+
+<div class="pv_page_default_wrap_vert">
+    <div class="pv_page_default_wrap_horiz">
+        {% include "login_block.html" %}
+    </div>
+
+    <!--    <p><a href="/pv_info/"> Вернуться к списку производителей </a></p>-->
+    <!--    <a class="manufacturer_link" href="/pv_info/"> Вернуться к списку производителей  </a>-->
+</div>
+{% endblock content %}
+
+
+
+
+
