@@ -25,6 +25,9 @@ class Pv(models.Model):
     manufacturer = models.ForeignKey(Manufacturer, on_delete = models.PROTECT)
 
 class Comment(models.Model):
+    """
+    Модель объекта comment для хранения в базе данных
+    """
     username = models.CharField(max_length=64)
     tittle = models.CharField(max_length=64)
     description = models.TextField()

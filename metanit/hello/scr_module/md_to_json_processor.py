@@ -1,7 +1,39 @@
+""" Модуль по извлечению данных из markdown формата в json """
 # from django.conf import settings
 from . import md_work_2 as mw2
 from ..common_package import json_work as js
 import os
+
+
+def run_md_process(base_dir):
+    """
+    Запуск процесса извлечения
+
+    Составляет 2 больших json файла по содержимому хранилища obsidian
+    Информация о производителе: "path" - полный путь к md файлу, "manufacturer" - название производителя,
+    "info" - список pv
+    pv_info_list - список производителей
+    pv_info_dict.json - словарь производителей (ключ - название производителя)
+
+    :param base_dir: (str) Путь к корневой папке проекта
+    """
+
+    path = os.path.join(base_dir, "hello", "static", "webdav_obs", "Pendosaytina`s Obsidian", "Увеселительные напитки")
+    pv_info_list_path = os.path.join(base_dir, "hello", "static", "json", "pv_info_list.json")
+    pv_info_dict_path = os.path.join(base_dir, "hello", "static", "json", "pv_info_dict.json")
+
+    md_filepath_list = find_all_md_in_dir(path, "md")
+    content_dict_list = get_full_content(md_filepath_list)
+    info_dict_list = get_full_info(content_dict_list)
+
+    pv_info_dict = {}
+    for info_dict in info_dict_list:
+        manufacturer = info_dict["manufacturer"]
+        pv_info_dict[manufacturer] = info_dict
+
+    js.write_json(pv_info_list_path, info_dict_list)
+    js.write_json(pv_info_dict_path, pv_info_dict)
+    return
 
 
 def find_all_md_in_dir(dir_path: str, file_ext: str, do_recurs=True) -> list[str]:
@@ -32,7 +64,7 @@ def get_full_content(filepath_list: list[str]) -> list[dict]:
     Считывает всё содержимое нескольких файлов
 
     :param filepath_list: (list[str]) Список полных путей к файлам
-    :return: (list[dict]) Список словарей. Словарь с ключами "path" и "content"
+    :return: (list[dict]) Список словарей контента. Словарь с ключами "path" и "content"
     """
     result = []
     for filepath in filepath_list:
@@ -41,7 +73,7 @@ def get_full_content(filepath_list: list[str]) -> list[dict]:
     return result
 
 
-def get_full_info(content_dict_list: list[dict])-> list[dict]:
+def get_full_info(content_dict_list: list[dict]) -> list[dict]:
     """
     Извлекает информацию из списка словарей контента
 
@@ -56,38 +88,8 @@ def get_full_info(content_dict_list: list[dict])-> list[dict]:
         manufacturer = os.path.basename(path).replace(".md", "")
         mw2.add_manufacturer(info, manufacturer)
         # info["manufacturer"] =
-        result.append({"path": path, "manufacturer": manufacturer ,"info": info})
+        result.append({"path": path, "manufacturer": manufacturer, "info": info})
     return result
-
-
-def run_md_process(base_dir):
-    """
-    Запуск процесса анализа
-
-    Составляет 2 больших json файла по содержимому хранилища obsidian
-    """
-    # try:
-    #     base_dir = settings.BASE_DIR
-    # except Exception as e:
-    #     print(e)
-    # base_dir = "C:/Users/Mihail/PycharmProjects/django/metanit"
-    # path = f"{base_dir}/hello/static/webdav_obs/Pendosaytina`s Obsidian/Увеселительные напитки/"
-    path = os.path.join(base_dir,"hello","static","webdav_obs", "Pendosaytina`s Obsidian", "Увеселительные напитки")
-    result_list_path = os.path.join(base_dir, "hello", "static", "json", "pv_info_list.json")
-    result_dict_path = os.path.join(base_dir, "hello", "static", "json", "pv_info_dict.json")
-    md_filepath_list = find_all_md_in_dir(path, "md")
-    content_dict_list = get_full_content(md_filepath_list)
-    info_dict_list = get_full_info(content_dict_list)
-    pv_info_dict = {}
-    for info_dict in info_dict_list:
-        manufacturer = info_dict["manufacturer"]
-        pv_info_dict[manufacturer] = info_dict
-        pass
-    js.write_json(result_list_path, info_dict_list)
-    js.write_json(result_dict_path, pv_info_dict)
-    return
-
-
 
 
 if __name__ == "__main__":

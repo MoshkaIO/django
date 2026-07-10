@@ -1,3 +1,4 @@
+""" Модуль по занесению данных из json в базу данных"""
 import os
 
 from . import manufacturer_pv_work
@@ -11,7 +12,6 @@ def run_json_process(base_dir: str, json_filename: str):
     (и manufacturer и pv)
     :param base_dir: (str) Путь к корневой папке
     :param json_filename: (str) Имя json-файла
-    :return:
     """
     json_path = os.path.join(base_dir, "hello", "static", "json", json_filename)
 
@@ -19,7 +19,7 @@ def run_json_process(base_dir: str, json_filename: str):
 
     for manufacturer_dict in manufacturer_info_list:
         try:
-            manufacturer_pv_work.create_manufacturer(manufacturer_dict)
+            manufacturer_pv_work.create_manufacturer_with_pv(manufacturer_dict)
         except Exception as e:
             print(f"Ошибка при обработке Manufacturer: {e}")
 
