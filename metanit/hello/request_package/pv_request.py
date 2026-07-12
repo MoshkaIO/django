@@ -12,10 +12,10 @@ def manufacturer_page(request, manufacturer_name: str):
     """
     manufacturer_model = manufacturer_pv_work.find_manufacturer(manufacturer_name)
     pv_list = manufacturer_pv_work.find_manufacturer_pv_list(manufacturer_name)
-    manufacturer_pv_name_list = manufacturer_pv_work.make_manufacturers_pv_struct()
+    all_manufacturer_all_pv_list = manufacturer_pv_work.make_manufacturers_pv_struct()
 
-    context = {"header": manufacturer_model.name, "title": manufacturer_model.name, "pv_info_list": pv_list,
-               "manufacturer_info_list": manufacturer_pv_name_list}
+    context = {"header": manufacturer_model.object.name, "title": manufacturer_model.object.name, "pv_info_list": pv_list,
+               "all_manufacturer_all_pv_list": all_manufacturer_all_pv_list}
 
     return render(request, "pv_list_page.html", context=context)
 
@@ -37,7 +37,7 @@ def manufacturer_link_page(request):
     """
     Страница с ссылками на всех производителей и на все их pv
     """
-    manufacturer_pv_name_list = manufacturer_pv_work.make_manufacturers_pv_struct()
+    all_manufacturer_all_pv_list = manufacturer_pv_work.make_manufacturers_pv_struct()
     context = {"header": "Производители pv", "title": "Производители pv",
-               "manufacturer_info_list": manufacturer_pv_name_list}
+               "all_manufacturer_all_pv_list": all_manufacturer_all_pv_list}
     return render(request, "manufacturer_list_page.html", context=context)

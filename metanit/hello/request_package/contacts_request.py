@@ -1,6 +1,6 @@
 """ Модуль для обработки запросов страницы с контактами """
 
-from ..models_module import comment_work
+from ..models_module import comment_work, page_work
 from ..scr_module import text_finder
 from ..forms import CommentForm
 
@@ -12,12 +12,13 @@ from . import common_request
 
 def contacts_main(request):
     if request.method == "POST":
-        return post_comment(request)
+        page = page_work.find_page("Контакты")
+        return post_comment(request, page.object)
     else:
         return get_contact_page(request)
 
 
-def post_comment(request):
+def post_comment(request, parent_object):
     """ Оставление комментария на странице """
     ready_form = CommentForm(request.POST)
     if ready_form.is_valid():
@@ -25,8 +26,8 @@ def post_comment(request):
         tittle = request.POST.get("tittle")
         description = request.POST.get("description")
         rating = request.POST.get("rating")
-        comment = comment_work.create_comment({"username": username, "tittle": tittle,
-                                               "description": description, "rating": rating})
+        comment = comment_work.create_comment({"username": username, "tittle": tittle, "description": description,
+                                               "rating": rating, "parent_object": parent_object})
         return common_request.success(request=request, message="Комментарий оставлен", link="success/")
     else:
         return HttpResponse("Invalid data")
