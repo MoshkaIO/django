@@ -14,7 +14,7 @@ class Comment(models.Model):
     """
     object = models.OneToOneField(Object, on_delete=models.CASCADE, primary_key=True,
                                   related_name="comment_object", default=0)
-    parent_object = models.OneToOneField(Object, on_delete=models.CASCADE, related_name="comment_parent_object",
+    parent_object = models.ForeignKey(Object, on_delete=models.CASCADE, related_name="comment_parent_object",
                                          default=0)
     username = models.CharField(max_length=64)
     # tittle = models.CharField(max_length=64)

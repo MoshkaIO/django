@@ -1,6 +1,6 @@
 """ Модуль для работы с объектами comment"""
 from ..models import Comment, Object
-
+from ..forms import CommentForm
 
 def create_comment(comment_dict: dict) -> Comment:
     """
@@ -19,3 +19,13 @@ def create_comment(comment_dict: dict) -> Comment:
 def find_all_comments() -> list[Comment]:
     """ Возвращает все комментарии"""
     return Comment.objects.all()
+
+
+def find_comments_of_object(object : Object):
+    comments = object.comment_parent_object.all()
+    return comments
+
+
+def get_comment_form():
+    """ Возвращает форму для создания объекта comment"""
+    return CommentForm

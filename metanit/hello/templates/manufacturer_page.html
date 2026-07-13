@@ -10,6 +10,7 @@
         {% include "pv_list_block.html" with pv_info_list=pv_info_list %}
         {% include "manufacturer_list_block.html" with all_manufacturer_all_pv_list=all_manufacturer_all_pv_list %}
     </div>
+    {% include "full_comment_block.html" with comment_form=comment_form comment_info_list=comment_list%}
 
 <!--    <p><a href="/pv_info/"> Вернуться к списку производителей </a></p>-->
     <a class="manufacturer_link" href="/pv_info/"> Вернуться к списку производителей  </a>

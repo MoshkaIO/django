@@ -23,7 +23,7 @@ def pv_page_template_debug(request):
                     "description": "Описание вида pv\nНесколько строк",
                     "rating": "Чел1: 10/10 \n Чел2: 0/10",
                     "image": "images/trollface.jpg"}]}
-    return render(request, "pv_list_page.html", context=context)
+    return render(request, "manufacturer_page.html", context=context)
 
 
 def pv_info_extract_debug(request):

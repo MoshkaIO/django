@@ -7,11 +7,6 @@
     <div class="pv_page_default_wrap_horiz">
         {% include "just_block.html" with text_block_list=text_block_list %}
     </div>
-    <div class="pv_page_default_wrap_horiz">
-        {% include "comment_form_block.html" with comment_form=comment_form %}
-    </div>
-    <div class="pv_page_default_wrap_horiz">
-        {% include "comment_list_block.html" with comment_info_list=comment_list %}
-    </div>
+    {% include "full_comment_block.html" with comment_form=comment_form comment_info_list=comment_list%}
 </div>
 {% endblock content %}

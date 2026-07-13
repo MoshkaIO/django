@@ -4,9 +4,15 @@
 {% block header %}{{header}}{% endblock header %}
 
 {% block content%}
+<div class="pv_page_default_wrap_vert">
+<!--    <div class="pv_page_default_wrap_horiz">-->
+        {% include "pv_block.html" with pv_info=pv_info %}
+        <div class="pv_block">
+            <p><a href="../"> Ссылка на страницу производителя </a></p>
+            <p><a href="/pv_info/"> Вернуться к списку производителей </a></p>
+        </div>
+<!--    </div>-->
 
-    {% include "pv_block.html" with pv_info=pv_info %}
-
-<p> <a  href="../"> Ссылка на страницу производителя </a>  </p>
-<p><a href="/pv_info/"> Вернуться к списку производителей </a> </p>
+    {% include "full_comment_block.html" with comment_form=comment_form comment_info_list=comment_list%}
+</div>
 {% endblock content %}
